@@ -1,18 +1,18 @@
 {
     "matches": [
         {
-            "home": "SC Freiburg",
-            "away": "RB Lipsk",
-            "score": "2:2",
-            "datetime": "Koniec",
+            "home": "Borussia Dortmund",
+            "away": "Bayer Leverkusen",
+            "score": "1:2",
+            "datetime": "29.11. 18:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_UmXt71lR",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/rb-leipzig-KbS1suSm/?mid=UmXt71lR",
+            "match_id": "g_1_OWwumtce",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/leverkusen-4jcj2zMd/?mid=OWwumtce",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -56,7 +56,7 @@
             "home": "TSG Hoffenheim",
             "away": "FC Augsburg",
             "score": "0:4",
-            "datetime": "Koniec",
+            "datetime": "29.11. 16:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
@@ -105,18 +105,18 @@
             }
         },
         {
-            "home": "Borussia Dortmund",
-            "away": "Bayer Leverkusen",
-            "score": "1:2",
-            "datetime": "Koniec",
+            "home": "SC Freiburg",
+            "away": "RB Lipsk",
+            "score": "2:2",
+            "datetime": "29.11. 14:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_OWwumtce",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/leverkusen-4jcj2zMd/?mid=OWwumtce",
+            "match_id": "g_1_UmXt71lR",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/rb-leipzig-KbS1suSm/?mid=UmXt71lR",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -2041,18 +2041,70 @@
             "match_stats": null
         },
         {
-            "home": "Valencia",
-            "away": "Osasuna",
-            "score": "1:1",
-            "datetime": "Koniec",
+            "home": "Real Sociedad",
+            "away": "Sevilla",
+            "score": "2:4",
+            "datetime": "29.11. 20:00",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_dKMBGcqg",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/osasuna-ETdxjU8a/valencia-CQeaytrD/?mid=dKMBGcqg",
+            "match_id": "g_1_lfJ3IJEt",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/real-sociedad-jNvak2f3/sevilla-h8oAv4Ts/?mid=lfJ3IJEt",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "home": "Celta Vigo",
+            "away": "Villarreal",
+            "score": "1:2",
+            "datetime": "29.11. 17:30",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "is_finished": true,
+            "is_live": false,
+            "stage": "Koniec",
+            "match_id": "g_1_Gjr7maF6",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/celta-vigo-8pvUZFhf/villarreal-lUatW5jE/?mid=Gjr7maF6",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -2096,7 +2148,7 @@
             "home": "A Coruna",
             "away": "Barcelona",
             "score": "1:5",
-            "datetime": "Koniec",
+            "datetime": "29.11. 15:15",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
@@ -2145,18 +2197,18 @@
             }
         },
         {
-            "home": "Celta Vigo",
-            "away": "Villarreal",
-            "score": "1:2",
-            "datetime": "Koniec",
+            "home": "Valencia",
+            "away": "Osasuna",
+            "score": "1:1",
+            "datetime": "29.11. 13:00",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_Gjr7maF6",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/celta-vigo-8pvUZFhf/villarreal-lUatW5jE/?mid=Gjr7maF6",
+            "match_id": "g_1_dKMBGcqg",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/osasuna-ETdxjU8a/valencia-CQeaytrD/?mid=dKMBGcqg",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -2781,44 +2833,7 @@
             "stage": "Koniec",
             "match_id": "g_1_zDtiisGs",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/betis-vJbTeCGP/sevilla-h8oAv4Ts/?mid=zDtiisGs",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         {
             "home": "Vallecano",
@@ -4171,5 +4186,5 @@
             "match_stats": null
         }
     ],
-    "updated": "2026-11-29 20:41"
+    "updated": "2026-11-30 07:39"
 }
