@@ -220,9 +220,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.1,
-                "draw": 3.8,
-                "away": 3
+                "home": 2.05,
+                "draw": 3.9,
+                "away": 3.1
             }
         },
         {
@@ -295,9 +295,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.55,
-                "draw": 4.5,
-                "away": 5
+                "home": 1.45,
+                "draw": 5,
+                "away": 5.75
             }
         },
         {
@@ -370,9 +370,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.91,
-                "draw": 3.9,
-                "away": 3.5
+                "home": 1.85,
+                "draw": 4,
+                "away": 3.6
             }
         },
         {
@@ -445,9 +445,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.45,
-                "draw": 3.5,
-                "away": 2.63
+                "home": 2.4,
+                "draw": 3.4,
+                "away": 2.7
             }
         },
         {
@@ -595,9 +595,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 4.33,
-                "draw": 4.1,
-                "away": 1.67
+                "home": 5.25,
+                "draw": 4.5,
+                "away": 1.53
             }
         },
         {
@@ -751,81 +751,6 @@
             }
         },
         {
-            "home": "Espanyol",
-            "away": "Getafe",
-            "datetime": "20:00",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "WzvW3Kam",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/espanyol-QFfPdh1J/getafe-dboeiWOt/?mid=WzvW3Kam",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 73,
-                "over25_pct": 53,
-                "over35_pct": 20,
-                "avg_goals_scored": 1.2,
-                "avg_goals_conceded": 1.4,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "D",
-                    "W",
-                    "L",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 73,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 0.87,
-                "avg_goals_conceded": 1.8,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "L",
-                    "L",
-                    "L",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.91,
-                "draw": 3.3,
-                "away": 4.33
-            }
-        },
-        {
             "home": "Real Sociedad",
             "away": "Real Madryt",
             "datetime": "02.12. 18:00",
@@ -895,9 +820,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 6.5,
-                "draw": 5.5,
-                "away": 1.4
+                "home": 6,
+                "draw": 5.25,
+                "away": 1.44
             }
         },
         {
@@ -971,8 +896,8 @@
             "h2h": [],
             "odds": {
                 "home": 1.4,
-                "draw": 5.5,
-                "away": 6.5
+                "draw": 5.75,
+                "away": 6.25
             }
         },
         {
@@ -1017,12 +942,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 73,
-                "over25_pct": 53,
-                "over35_pct": 20,
-                "avg_goals_scored": 1.2,
-                "avg_goals_conceded": 1.4,
+                "btts_pct": 53,
+                "over15_pct": 67,
+                "over25_pct": 47,
+                "over35_pct": 13,
+                "avg_goals_scored": 1.13,
+                "avg_goals_conceded": 1.2,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1032,10 +957,10 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "D",
                     "W",
                     "D",
                     "W",
-                    "L",
                     "L"
                 ],
                 "corners_per_match": [],
@@ -1120,9 +1045,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.25,
+                "home": 2.3,
                 "draw": 3.7,
-                "away": 2.88
+                "away": 2.75
             }
         },
         {
@@ -1346,8 +1271,8 @@
             "h2h": [],
             "odds": {
                 "home": 1.1,
-                "draw": 8.5,
-                "away": 17
+                "draw": 9,
+                "away": 19
             }
         },
         {
@@ -1421,7 +1346,7 @@
             "h2h": [],
             "odds": {
                 "home": 2.05,
-                "draw": 3.3,
+                "draw": 3.4,
                 "away": 3.4
             }
         },
@@ -1498,6 +1423,81 @@
                 "home": 4.75,
                 "draw": 4,
                 "away": 1.62
+            }
+        },
+        {
+            "home": "Getafe",
+            "away": "Valencia",
+            "datetime": "06.12. 17:30",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "tltgGlkA",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/getafe-dboeiWOt/valencia-CQeaytrD/?mid=tltgGlkA",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 40,
+                "over15_pct": 67,
+                "over25_pct": 40,
+                "over35_pct": 27,
+                "avg_goals_scored": 0.8,
+                "avg_goals_conceded": 1.73,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "L",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 33,
+                "over15_pct": 53,
+                "over25_pct": 47,
+                "over35_pct": 33,
+                "avg_goals_scored": 1.07,
+                "avg_goals_conceded": 1.4,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "W",
+                    "W",
+                    "L",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.4,
+                "draw": 2.9,
+                "away": 3.2
             }
         }
     ],
@@ -1699,17 +1699,17 @@
             "league_id": "laliga"
         },
         {
-            "team": "Osasuna",
+            "team": "Espanyol",
             "points": "16",
             "rank": 11,
-            "url": "https://www.flashscore.pl/druzyna/osasuna/ETdxjU8a/",
+            "url": "https://www.flashscore.pl/druzyna/espanyol/QFfPdh1J/",
             "league_id": "laliga"
         },
         {
-            "team": "Espanyol",
-            "points": "15",
+            "team": "Osasuna",
+            "points": "16",
             "rank": 12,
-            "url": "https://www.flashscore.pl/druzyna/espanyol/QFfPdh1J/",
+            "url": "https://www.flashscore.pl/druzyna/osasuna/ETdxjU8a/",
             "league_id": "laliga"
         },
         {
@@ -1741,17 +1741,17 @@
             "league_id": "laliga"
         },
         {
-            "team": "Levante",
-            "points": "12",
+            "team": "Getafe",
+            "points": "13",
             "rank": 17,
-            "url": "https://www.flashscore.pl/druzyna/levante/G8FL0ShI/",
+            "url": "https://www.flashscore.pl/druzyna/getafe/dboeiWOt/",
             "league_id": "laliga"
         },
         {
-            "team": "Getafe",
+            "team": "Levante",
             "points": "12",
             "rank": 18,
-            "url": "https://www.flashscore.pl/druzyna/getafe/dboeiWOt/",
+            "url": "https://www.flashscore.pl/druzyna/levante/G8FL0ShI/",
             "league_id": "laliga"
         },
         {
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-11-30 07:39"
+    "updated": "2026-12-01 02:00"
 }
