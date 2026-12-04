@@ -3,7 +3,7 @@
         {
             "home": "Bayern Monachium",
             "away": "Paderborn",
-            "datetime": "04.12. 19:30",
+            "datetime": "19:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -70,9 +70,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.14,
-                "draw": 8,
-                "away": 12
+                "home": 1.11,
+                "draw": 8.5,
+                "away": 14
             }
         },
         {
@@ -295,9 +295,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.51,
-                "draw": 4.7,
-                "away": 5.1
+                "home": 1.48,
+                "draw": 4.9,
+                "away": 5.4
             }
         },
         {
@@ -371,7 +371,7 @@
             "h2h": [],
             "odds": {
                 "home": 1.77,
-                "draw": 4,
+                "draw": 3.9,
                 "away": 3.9
             }
         },
@@ -445,9 +445,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.45,
-                "draw": 3.4,
-                "away": 2.8
+                "home": 2.4,
+                "draw": 3.3,
+                "away": 2.85
             }
         },
         {
@@ -753,7 +753,7 @@
         {
             "home": "Alaves",
             "away": "Espanyol",
-            "datetime": "04.12. 20:00",
+            "datetime": "20:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -820,9 +820,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2,
-                "draw": 3.3,
-                "away": 4
+                "home": 1.95,
+                "draw": 3.4,
+                "away": 4.1
             }
         },
         {
@@ -897,7 +897,7 @@
             "odds": {
                 "home": 2.3,
                 "draw": 3.7,
-                "away": 2.8
+                "away": 2.85
             }
         },
         {
@@ -970,9 +970,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.69,
+                "home": 1.77,
                 "draw": 3.8,
-                "away": 4.4
+                "away": 4.5
             }
         },
         {
@@ -1045,9 +1045,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.69,
+                "home": 1.8,
                 "draw": 4.3,
-                "away": 4
+                "away": 3.9
             }
         },
         {
@@ -1120,9 +1120,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.11,
-                "draw": 9,
-                "away": 14
+                "home": 1.14,
+                "draw": 10,
+                "away": 15
             }
         },
         {
@@ -1140,10 +1140,10 @@
             "home_stats": {
                 "total_matches": 15,
                 "btts_pct": 47,
-                "over15_pct": 80,
-                "over25_pct": 40,
+                "over15_pct": 87,
+                "over25_pct": 47,
                 "over35_pct": 27,
-                "avg_goals_scored": 1.33,
+                "avg_goals_scored": 1.53,
                 "avg_goals_conceded": 1.6,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1154,11 +1154,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "W",
                     "D",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1195,9 +1195,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.05,
+                "home": 2,
                 "draw": 3.4,
-                "away": 3.5
+                "away": 3.7
             }
         },
         {
@@ -1272,7 +1272,7 @@
             "odds": {
                 "home": 5.2,
                 "draw": 4.5,
-                "away": 1.51
+                "away": 1.53
             }
         },
         {
@@ -1289,11 +1289,11 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 40,
-                "over15_pct": 67,
+                "btts_pct": 33,
+                "over15_pct": 60,
                 "over25_pct": 40,
                 "over35_pct": 27,
-                "avg_goals_scored": 0.8,
+                "avg_goals_scored": 0.73,
                 "avg_goals_conceded": 1.73,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1304,8 +1304,8 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
-                    "D",
                     "L",
+                    "D",
                     "L",
                     "L",
                     "L"
@@ -1318,10 +1318,10 @@
             "away_stats": {
                 "total_matches": 15,
                 "btts_pct": 33,
-                "over15_pct": 53,
+                "over15_pct": 60,
                 "over25_pct": 47,
                 "over35_pct": 33,
-                "avg_goals_scored": 1.07,
+                "avg_goals_scored": 1.2,
                 "avg_goals_conceded": 1.4,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1332,11 +1332,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "W",
                     "W",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1345,8 +1345,8 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.45,
-                "draw": 2.95,
+                "home": 2.5,
+                "draw": 2.85,
                 "away": 3.2
             }
         },
@@ -1443,7 +1443,7 @@
                 "over15_pct": 80,
                 "over25_pct": 60,
                 "over35_pct": 53,
-                "avg_goals_scored": 1.6,
+                "avg_goals_scored": 1.93,
                 "avg_goals_conceded": 1.6,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1455,10 +1455,10 @@
                 "avg_offsides": 0,
                 "form": [
                     "W",
+                    "W",
                     "D",
                     "D",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1471,8 +1471,8 @@
                 "over15_pct": 80,
                 "over25_pct": 47,
                 "over35_pct": 27,
-                "avg_goals_scored": 1.0,
-                "avg_goals_conceded": 1.87,
+                "avg_goals_scored": 1.13,
+                "avg_goals_conceded": 1.73,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1482,11 +1482,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "L",
                     "L",
                     "L",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1495,9 +1495,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.38,
-                "draw": 4.4,
-                "away": 7.5
+                "home": 1.37,
+                "draw": 4.6,
+                "away": 7
             }
         }
     ],
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-03 07:10"
+    "updated": "2026-12-04 08:10"
 }

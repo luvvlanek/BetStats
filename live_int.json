@@ -520,58 +520,6 @@
                 }
             }
         },
-        "FC Augsburg_1. FSV Mainz 05": {
-            "home": "FC Augsburg",
-            "away": "1. FSV Mainz 05",
-            "is_live": false,
-            "is_finished": true,
-            "score": "3:1",
-            "stage": "Koniec",
-            "datetime": "22.11. 14:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_tjJShBTG",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/mainz-EuakNmc1/?mid=tjJShBTG",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
         "FC Schalke 04_VfB Stuttgart": {
             "home": "FC Schalke 04",
             "away": "VfB Stuttgart",
@@ -1981,5 +1929,5 @@
             "match_stats": null
         }
     },
-    "updated": "2026-12-03 07:10:17"
+    "updated": "2026-12-04 08:10:34"
 }
