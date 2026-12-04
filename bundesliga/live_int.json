@@ -520,6 +520,58 @@
                 }
             }
         },
+        "FC Augsburg_1. FSV Mainz 05": {
+            "home": "FC Augsburg",
+            "away": "1. FSV Mainz 05",
+            "is_live": false,
+            "is_finished": true,
+            "score": "3:1",
+            "stage": "Koniec",
+            "datetime": "22.11. 14:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_tjJShBTG",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/mainz-EuakNmc1/?mid=tjJShBTG",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "FC Schalke 04_VfB Stuttgart": {
             "home": "FC Schalke 04",
             "away": "VfB Stuttgart",
@@ -937,6 +989,20 @@
             "match_id": "g_1_hW5lOaOP",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/koln-WG9pOTse/union-berlin-pzHW4oaE/?mid=hW5lOaOP",
             "match_stats": null
+        },
+        "Bayern Monachium_Paderborn": {
+            "home": "Bayern Monachium",
+            "away": "Paderborn",
+            "is_live": true,
+            "is_finished": false,
+            "score": "1:0",
+            "stage": "57",
+            "datetime": "57",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_j31hEIef",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/bayern-nVp0wiqd/paderborn-G2Op923t/?mid=j31hEIef"
         },
         "Barcelona_Atl. Madryt": {
             "home": "Barcelona",
@@ -1927,7 +1993,21 @@
             "match_id": "g_1_YP1ZTDIG",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/ath-bilbao-IP5zl0cJ/osasuna-ETdxjU8a/?mid=YP1ZTDIG",
             "match_stats": null
+        },
+        "Alaves_Espanyol": {
+            "home": "Alaves",
+            "away": "Espanyol",
+            "is_live": true,
+            "is_finished": false,
+            "score": "1:1",
+            "stage": "Przerwa",
+            "datetime": "Przerwa",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_UXKJEyE5",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/alaves-hxt57t2q/espanyol-QFfPdh1J/?mid=UXKJEyE5"
         }
     },
-    "updated": "2026-12-04 08:10:34"
+    "updated": "2026-12-04 21:02:51"
 }
