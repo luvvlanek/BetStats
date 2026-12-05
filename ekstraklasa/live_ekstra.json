@@ -1,5 +1,57 @@
 {
     "matches": {
+        "Zagłębie Lubin_Wisła Kraków": {
+            "home": "Zagłębie Lubin",
+            "away": "Wisła Kraków",
+            "is_live": false,
+            "is_finished": true,
+            "score": "1:0",
+            "stage": "Koniec",
+            "datetime": "04.12. 19:30",
+            "league_id": "ekstraklasa",
+            "league_name": "PKO BP Ekstraklasa",
+            "league_flag": "🇵🇱",
+            "match_id": "g_1_l2NAmyGG",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/wisla-krakow-rob20Q2Q/zaglebie-lubin-tlYOere0/?mid=l2NAmyGG",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Wieczysta Kraków_Korona Kielce": {
             "home": "Wieczysta Kraków",
             "away": "Korona Kielce",
@@ -7,7 +59,7 @@
             "is_finished": true,
             "score": "2:3",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "04.12. 17:00",
             "league_id": "ekstraklasa",
             "league_name": "PKO BP Ekstraklasa",
             "league_flag": "🇵🇱",
@@ -741,44 +793,7 @@
             "league_flag": "🇵🇱",
             "match_id": "g_1_Mw26BMo2",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/radomiak-radom-zD5nYhAT/wisla-krakow-rob20Q2Q/?mid=Mw26BMo2",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Zagłębie Lubin_Górnik Zabrze": {
             "home": "Zagłębie Lubin",
@@ -975,19 +990,57 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/motor-lublin-IoLk2VlL/wisla-plock-QoZYVU3E/?mid=jBkFiSfT",
             "match_stats": null
         },
-        "Zagłębie Lubin_Wisła Kraków": {
-            "home": "Zagłębie Lubin",
-            "away": "Wisła Kraków",
-            "is_live": true,
-            "is_finished": false,
-            "score": "1:0",
-            "stage": "Przerwa",
-            "datetime": "Przerwa",
-            "league_id": "ekstraklasa",
-            "league_name": "PKO BP Ekstraklasa",
+        "Stal Mielec_Arka Gdynia": {
+            "home": "Stal Mielec",
+            "away": "Arka Gdynia",
+            "is_live": false,
+            "is_finished": true,
+            "score": "2:2",
+            "stage": "Koniec",
+            "datetime": "04.12. 19:30",
+            "league_id": "betclic-1-liga",
+            "league_name": "Betclic 1. Liga",
             "league_flag": "🇵🇱",
-            "match_id": "g_1_l2NAmyGG",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/wisla-krakow-rob20Q2Q/zaglebie-lubin-tlYOere0/?mid=l2NAmyGG"
+            "match_id": "g_1_SdYhfYaL",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/arka-gdynia-feEez0Ei/stal-mielec-pxXiDZkQ/?mid=SdYhfYaL",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
         },
         "Pogoń Siedlce_Miedź Legnica": {
             "home": "Pogoń Siedlce",
@@ -996,7 +1049,7 @@
             "is_finished": true,
             "score": "0:2",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "04.12. 17:00",
             "league_id": "betclic-1-liga",
             "league_name": "Betclic 1. Liga",
             "league_flag": "🇵🇱",
@@ -1730,44 +1783,7 @@
             "league_flag": "🇵🇱",
             "match_id": "g_1_OOBpK0Ii",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/arka-gdynia-feEez0Ei/pogon-grodzisk-mazowiecki-4nBQsDq2/?mid=OOBpK0Ii",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Polonia Warszawa_Stal Mielec": {
             "home": "Polonia Warszawa",
@@ -1963,21 +1979,7 @@
             "match_id": "g_1_dIXG3KGD",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/miedz-legnica-lnY5n2Xe/puszcza-dtqx13O8/?mid=dIXG3KGD",
             "match_stats": null
-        },
-        "Stal Mielec_Arka Gdynia": {
-            "home": "Stal Mielec",
-            "away": "Arka Gdynia",
-            "is_live": true,
-            "is_finished": false,
-            "score": "1:1",
-            "stage": "51",
-            "datetime": "51",
-            "league_id": "betclic-1-liga",
-            "league_name": "Betclic 1. Liga",
-            "league_flag": "🇵🇱",
-            "match_id": "g_1_SdYhfYaL",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/arka-gdynia-feEez0Ei/stal-mielec-pxXiDZkQ/?mid=SdYhfYaL"
         }
     },
-    "updated": "2026-12-04 20:45:06"
+    "updated": "2026-12-05 07:03:56"
 }
