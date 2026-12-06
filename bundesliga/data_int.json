@@ -3,7 +3,7 @@
         {
             "home": "FC Schalke 04",
             "away": "Borussia Dortmund",
-            "datetime": "06.12. 14:30",
+            "datetime": "14:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -70,15 +70,15 @@
             },
             "h2h": [],
             "odds": {
-                "home": 5.1,
+                "home": 5.2,
                 "draw": 4.1,
-                "away": 1.59
+                "away": 1.57
             }
         },
         {
             "home": "Elversberg",
             "away": "VfB Stuttgart",
-            "datetime": "06.12. 16:30",
+            "datetime": "16:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -145,9 +145,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.5,
-                "draw": 4.3,
-                "away": 1.8
+                "home": 3.3,
+                "draw": 4.1,
+                "away": 1.95
             }
         },
         {
@@ -753,7 +753,7 @@
         {
             "home": "Osasuna",
             "away": "Elche",
-            "datetime": "06.12. 13:00",
+            "datetime": "13:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -821,14 +821,14 @@
             "h2h": [],
             "odds": {
                 "home": 2,
-                "draw": 3.4,
-                "away": 3.9
+                "draw": 3.3,
+                "away": 4
             }
         },
         {
             "home": "Ath. Bilbao",
             "away": "Real Madryt",
-            "datetime": "06.12. 15:15",
+            "datetime": "15:15",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -895,15 +895,15 @@
             },
             "h2h": [],
             "odds": {
-                "home": 5.5,
+                "home": 5.4,
                 "draw": 4.7,
-                "away": 1.53
+                "away": 1.54
             }
         },
         {
             "home": "Getafe",
             "away": "Valencia",
-            "datetime": "06.12. 17:30",
+            "datetime": "17:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -978,7 +978,7 @@
         {
             "home": "Atl. Madryt",
             "away": "Betis",
-            "datetime": "06.12. 20:00",
+            "datetime": "20:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -1045,9 +1045,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.57,
-                "draw": 4.5,
-                "away": 5.2
+                "home": 1.54,
+                "draw": 4.4,
+                "away": 5.9
             }
         },
         {
@@ -1120,9 +1120,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.43,
-                "draw": 4.7,
-                "away": 7
+                "home": 1.42,
+                "draw": 4.6,
+                "away": 7.5
             }
         },
         {
@@ -1397,7 +1397,7 @@
                 "over25_pct": 100,
                 "over35_pct": 67,
                 "avg_goals_scored": 3.6,
-                "avg_goals_conceded": 1.4,
+                "avg_goals_conceded": 1.33,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1498,81 +1498,6 @@
                 "home": 1.33,
                 "draw": 5.6,
                 "away": 6.5
-            }
-        },
-        {
-            "home": "Barcelona",
-            "away": "Celta Vigo",
-            "datetime": "31",
-            "status": "live",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "YNxoIAKc",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/barcelona-SKbpVP5K/celta-vigo-8pvUZFhf/?mid=YNxoIAKc",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 87,
-                "over15_pct": 100,
-                "over25_pct": 100,
-                "over35_pct": 67,
-                "avg_goals_scored": 3.6,
-                "avg_goals_conceded": 1.4,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "W",
-                    "W",
-                    "W",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 67,
-                "over25_pct": 67,
-                "over35_pct": 13,
-                "avg_goals_scored": 1.27,
-                "avg_goals_conceded": 1.13,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "L",
-                    "L",
-                    "L",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.15,
-                "draw": 8,
-                "away": 15
             }
         }
     ],
@@ -1705,7 +1630,7 @@
         },
         {
             "team": "Barcelona",
-            "points": "43",
+            "points": "45",
             "rank": 1,
             "url": "https://www.flashscore.pl/druzyna/barcelona/SKbpVP5K/",
             "league_id": "laliga"
@@ -1803,7 +1728,7 @@
         },
         {
             "team": "Celta Vigo",
-            "points": "14",
+            "points": "13",
             "rank": 15,
             "url": "https://www.flashscore.pl/druzyna/celta-vigo/8pvUZFhf/",
             "league_id": "laliga"
@@ -1856,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-05 20:45"
+    "updated": "2026-12-06 07:06"
 }
