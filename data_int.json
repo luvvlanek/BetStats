@@ -70,9 +70,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.2,
+                "home": 2.25,
                 "draw": 3.5,
-                "away": 3
+                "away": 2.95
             }
         },
         {
@@ -220,9 +220,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.42,
-                "draw": 5.2,
-                "away": 6
+                "home": 1.48,
+                "draw": 4.9,
+                "away": 5.4
             }
         },
         {
@@ -370,8 +370,8 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.31,
-                "draw": 5.9,
+                "home": 1.3,
+                "draw": 5.8,
                 "away": 7
             }
         },
@@ -670,9 +670,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.3,
-                "draw": 4,
-                "away": 1.95
+                "home": 3.6,
+                "draw": 4.2,
+                "away": 1.77
             }
         },
         {
@@ -745,15 +745,15 @@
             },
             "h2h": [],
             "odds": {
-                "home": null,
-                "draw": null,
-                "away": null
+                "home": 1.17,
+                "draw": 8,
+                "away": 9.5
             }
         },
         {
             "home": "Sevilla",
             "away": "Malaga",
-            "datetime": "07.12. 20:00",
+            "datetime": "20:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -1139,12 +1139,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 73,
-                "over25_pct": 47,
-                "over35_pct": 33,
-                "avg_goals_scored": 1.8,
-                "avg_goals_conceded": 1.2,
+                "btts_pct": 67,
+                "over15_pct": 80,
+                "over25_pct": 53,
+                "over35_pct": 40,
+                "avg_goals_scored": 2.13,
+                "avg_goals_conceded": 1.53,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1155,10 +1155,10 @@
                 "avg_offsides": 0,
                 "form": [
                     "W",
+                    "W",
                     "L",
                     "W",
-                    "D",
-                    "W"
+                    "D"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1214,12 +1214,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 40,
+                "btts_pct": 47,
                 "over15_pct": 87,
                 "over25_pct": 53,
-                "over35_pct": 13,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 0.73,
+                "over35_pct": 20,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 1.13,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1230,10 +1230,10 @@
                 "avg_offsides": 0,
                 "form": [
                     "L",
+                    "L",
                     "W",
                     "W",
-                    "W",
-                    "L"
+                    "W"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1499,81 +1499,6 @@
                 "draw": 8.5,
                 "away": 14
             }
-        },
-        {
-            "home": "Atl. Madryt",
-            "away": "Betis",
-            "datetime": "26",
-            "status": "live",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "tUkaf7Sj",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/betis-vJbTeCGP/?mid=tUkaf7Sj",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 40,
-                "over15_pct": 87,
-                "over25_pct": 53,
-                "over35_pct": 13,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 0.73,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "W",
-                    "W",
-                    "W",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 73,
-                "over25_pct": 47,
-                "over35_pct": 33,
-                "avg_goals_scored": 1.8,
-                "avg_goals_conceded": 1.2,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "L",
-                    "W",
-                    "D",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.61,
-                "draw": 4.2,
-                "away": 5.4
-            }
         }
     ],
     "standings": [
@@ -1719,14 +1644,14 @@
         },
         {
             "team": "Atl. Madryt",
-            "points": "37",
+            "points": "34",
             "rank": 3,
             "url": "https://www.flashscore.pl/druzyna/atl-madryt/jaarqpLQ/",
             "league_id": "laliga"
         },
         {
             "team": "Betis",
-            "points": "27",
+            "points": "30",
             "rank": 4,
             "url": "https://www.flashscore.pl/druzyna/betis/vJbTeCGP/",
             "league_id": "laliga"
@@ -1856,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-06 20:36"
+    "updated": "2026-12-07 07:36"
 }

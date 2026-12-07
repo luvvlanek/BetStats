@@ -1,18 +1,18 @@
 {
     "matches": [
         {
-            "home": "FC Schalke 04",
-            "away": "Borussia Dortmund",
-            "score": "0:1",
-            "datetime": "Koniec",
+            "home": "Elversberg",
+            "away": "VfB Stuttgart",
+            "score": "5:2",
+            "datetime": "06.12. 16:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_QLPayD23",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/schalke-0Ija0Ej9/?mid=QLPayD23",
+            "match_id": "g_1_QwPC6Rgo",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elversberg-6in2Eknb/stuttgart-nJQmYp1B/?mid=QwPC6Rgo",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -53,18 +53,18 @@
             }
         },
         {
-            "home": "Elversberg",
-            "away": "VfB Stuttgart",
-            "score": "5:2",
-            "datetime": "Koniec",
+            "home": "FC Schalke 04",
+            "away": "Borussia Dortmund",
+            "score": "0:1",
+            "datetime": "06.12. 14:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_QwPC6Rgo",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elversberg-6in2Eknb/stuttgart-nJQmYp1B/?mid=QwPC6Rgo",
+            "match_id": "g_1_QLPayD23",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/schalke-0Ija0Ej9/?mid=QLPayD23",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -991,18 +991,70 @@
             "match_stats": null
         },
         {
-            "home": "Osasuna",
-            "away": "Elche",
-            "score": "2:0",
-            "datetime": "Koniec",
+            "home": "Atl. Madryt",
+            "away": "Betis",
+            "score": "5:6",
+            "datetime": "06.12. 20:00",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_lEq1ESJM",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elche-4jl02tPF/osasuna-ETdxjU8a/?mid=lEq1ESJM",
+            "match_id": "g_1_tUkaf7Sj",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/betis-vJbTeCGP/?mid=tUkaf7Sj",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "home": "Getafe",
+            "away": "Valencia",
+            "score": "0:3",
+            "datetime": "06.12. 17:30",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "is_finished": true,
+            "is_live": false,
+            "stage": "Koniec",
+            "match_id": "g_1_tltgGlkA",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/getafe-dboeiWOt/valencia-CQeaytrD/?mid=tltgGlkA",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -1046,7 +1098,7 @@
             "home": "Ath. Bilbao",
             "away": "Real Madryt",
             "score": "1:1",
-            "datetime": "Koniec",
+            "datetime": "06.12. 15:15",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
@@ -1095,18 +1147,18 @@
             }
         },
         {
-            "home": "Getafe",
-            "away": "Valencia",
-            "score": "0:3",
-            "datetime": "Koniec",
+            "home": "Osasuna",
+            "away": "Elche",
+            "score": "2:0",
+            "datetime": "06.12. 13:00",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
             "is_finished": true,
             "is_live": false,
             "stage": "Koniec",
-            "match_id": "g_1_tltgGlkA",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/getafe-dboeiWOt/valencia-CQeaytrD/?mid=tltgGlkA",
+            "match_id": "g_1_lEq1ESJM",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elche-4jl02tPF/osasuna-ETdxjU8a/?mid=lEq1ESJM",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -1719,6 +1771,21 @@
             }
         },
         {
+            "home": "Valencia",
+            "away": "Osasuna",
+            "score": "1:1",
+            "datetime": "29.11. 13:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "is_finished": true,
+            "is_live": false,
+            "stage": "Koniec",
+            "match_id": "g_1_dKMBGcqg",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/osasuna-ETdxjU8a/valencia-CQeaytrD/?mid=dKMBGcqg",
+            "match_stats": null
+        },
+        {
             "home": "Real Madryt",
             "away": "Alaves",
             "score": "1:2",
@@ -1912,22 +1979,7 @@
             "match_id": "g_1_Yq8ZYa0D",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/valencia-CQeaytrD/vallecano-8bcjFy6O/?mid=Yq8ZYa0D",
             "match_stats": null
-        },
-        {
-            "home": "Alaves",
-            "away": "A Coruna",
-            "score": "3:1",
-            "datetime": "21.11. 13:00",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "is_finished": true,
-            "is_live": false,
-            "stage": "Koniec",
-            "match_id": "g_1_8tJwQ4Hr",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/alaves-hxt57t2q/?mid=8tJwQ4Hr",
-            "match_stats": null
         }
     ],
-    "updated": "2026-12-06 20:36"
+    "updated": "2026-12-07 07:36"
 }
