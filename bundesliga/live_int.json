@@ -990,6 +990,58 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/union-berlin-pzHW4oaE/?mid=nXgNPCaU",
             "match_stats": null
         },
+        "Sevilla_Malaga": {
+            "home": "Sevilla",
+            "away": "Malaga",
+            "is_live": false,
+            "is_finished": true,
+            "score": "6:1",
+            "stage": "Koniec",
+            "datetime": "07.12. 20:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_pIzQUm43",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/malaga-25tIqYiJ/sevilla-h8oAv4Ts/?mid=pIzQUm43",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Atl. Madryt_Betis": {
             "home": "Atl. Madryt",
             "away": "Betis",
@@ -1731,44 +1783,7 @@
             "league_flag": "🇪🇸",
             "match_id": "g_1_OGoFowpJ",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/barcelona-SKbpVP5K/?mid=OGoFowpJ",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Valencia_Osasuna": {
             "home": "Valencia",
@@ -1964,22 +1979,7 @@
             "match_id": "g_1_zDtiisGs",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/betis-vJbTeCGP/sevilla-h8oAv4Ts/?mid=zDtiisGs",
             "match_stats": null
-        },
-        "Vallecano_Valencia": {
-            "home": "Vallecano",
-            "away": "Valencia",
-            "is_live": false,
-            "is_finished": true,
-            "score": "0:1",
-            "stage": "Koniec",
-            "datetime": "21.11. 15:15",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_Yq8ZYa0D",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/valencia-CQeaytrD/vallecano-8bcjFy6O/?mid=Yq8ZYa0D",
-            "match_stats": null
         }
     },
-    "updated": "2026-12-07 07:36:24"
+    "updated": "2026-12-08 02:06:15"
 }
