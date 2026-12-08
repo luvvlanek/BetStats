@@ -1,5 +1,57 @@
 {
     "matches": {
+        "Wisła Płock_Śląsk Wrocław": {
+            "home": "Wisła Płock",
+            "away": "Śląsk Wrocław",
+            "is_live": false,
+            "is_finished": true,
+            "score": "1:0",
+            "stage": "Koniec",
+            "datetime": "07.12. 18:00",
+            "league_id": "ekstraklasa",
+            "league_name": "PKO BP Ekstraklasa",
+            "league_flag": "🇵🇱",
+            "match_id": "g_1_MFLIoFpT",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/slask-wroclaw-E1Oxemse/wisla-plock-QoZYVU3E/?mid=MFLIoFpT",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Piast Gliwice_Jagiellonia Białystok": {
             "home": "Piast Gliwice",
             "away": "Jagiellonia Białystok",
@@ -741,44 +793,7 @@
             "league_flag": "🇵🇱",
             "match_id": "g_1_KUiptYjg",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/widzew-lodz-rNOIW3uC/zaglebie-lubin-tlYOere0/?mid=KUiptYjg",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Górnik Zabrze_Wisła Płock": {
             "home": "Górnik Zabrze",
@@ -975,20 +990,57 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/legia-warszawa-K6kUepBs/rakow-czestochowa-SQOrbYim/?mid=04Rv8muA",
             "match_stats": null
         },
-        "Jagiellonia Białystok_GKS Katowice": {
-            "home": "Jagiellonia Białystok",
-            "away": "GKS Katowice",
+        "Polonia Bytom_Bruk-Bet T.": {
+            "home": "Polonia Bytom",
+            "away": "Bruk-Bet T.",
             "is_live": false,
             "is_finished": true,
-            "score": "1:0",
+            "score": "0:0",
             "stage": "Koniec",
-            "datetime": "08.11. 13:45",
-            "league_id": "ekstraklasa",
-            "league_name": "PKO BP Ekstraklasa",
+            "datetime": "07.12. 16:30",
+            "league_id": "betclic-1-liga",
+            "league_name": "Betclic 1. Liga",
             "league_flag": "🇵🇱",
-            "match_id": "g_1_CQJQbq2d",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/gks-katowice-K4AgRmS1/jagiellonia-bialystok-lIDaZJTc/?mid=CQJQbq2d",
-            "match_stats": null
+            "match_id": "g_1_SxraYjw2",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/nieciecza-YNkK4khO/polonia-bytom-vRn3UqXP/?mid=SxraYjw2",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
         },
         "Stal Rzeszów_Warta Poznań": {
             "home": "Stal Rzeszów",
@@ -1731,44 +1783,7 @@
             "league_flag": "🇵🇱",
             "match_id": "g_1_IPaJLDgd",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/podbeskidzie-b-b-zBPYeTRl/pogon-grodzisk-mazowiecki-4nBQsDq2/?mid=IPaJLDgd",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Chrobry Głogów_Unia Skierniewice": {
             "home": "Chrobry Głogów",
@@ -1964,22 +1979,7 @@
             "match_id": "g_1_6qVeGc0J",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/pogon-grodzisk-mazowiecki-4nBQsDq2/pogon-siedlce-d6IVB42i/?mid=6qVeGc0J",
             "match_stats": null
-        },
-        "ŁKS Łódź_Stal Rzeszów": {
-            "home": "ŁKS Łódź",
-            "away": "Stal Rzeszów",
-            "is_live": false,
-            "is_finished": true,
-            "score": "1:0",
-            "stage": "Koniec",
-            "datetime": "08.11. 13:30",
-            "league_id": "betclic-1-liga",
-            "league_name": "Betclic 1. Liga",
-            "league_flag": "🇵🇱",
-            "match_id": "g_1_K8QXL1Ws",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/lks-lodz-ShUKWHDG/stal-rzeszow-IkpY1q92/?mid=K8QXL1Ws",
-            "match_stats": null
         }
     },
-    "updated": "2026-12-07 07:19:42"
+    "updated": "2026-12-08 01:50:00"
 }
