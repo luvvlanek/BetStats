@@ -990,6 +990,58 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/union-berlin-pzHW4oaE/?mid=nXgNPCaU",
             "match_stats": null
         },
+        "Vallecano_Ath. Bilbao": {
+            "home": "Vallecano",
+            "away": "Ath. Bilbao",
+            "is_live": false,
+            "is_finished": true,
+            "score": "0:5",
+            "stage": "Koniec",
+            "datetime": "Koniec",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_zsIUF5yo",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/ath-bilbao-IP5zl0cJ/vallecano-8bcjFy6O/?mid=zsIUF5yo",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Sevilla_Malaga": {
             "home": "Sevilla",
             "away": "Malaga",
@@ -1731,44 +1783,7 @@
             "league_flag": "🇪🇸",
             "match_id": "g_1_Gjr7maF6",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/celta-vigo-8pvUZFhf/villarreal-lUatW5jE/?mid=Gjr7maF6",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "A Coruna_Barcelona": {
             "home": "A Coruna",
@@ -1981,5 +1996,5 @@
             "match_stats": null
         }
     },
-    "updated": "2026-12-09 03:58:53"
+    "updated": "2026-12-09 20:48:08"
 }

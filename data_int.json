@@ -72,7 +72,7 @@
             "odds": {
                 "home": 2.25,
                 "draw": 3.5,
-                "away": 2.95
+                "away": 3
             }
         },
         {
@@ -145,9 +145,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.5,
-                "draw": 4.1,
-                "away": 1.83
+                "home": 3.6,
+                "draw": 4,
+                "away": 1.87
             }
         },
         {
@@ -222,7 +222,7 @@
             "odds": {
                 "home": 1.48,
                 "draw": 4.9,
-                "away": 5.4
+                "away": 5.5
             }
         },
         {
@@ -370,8 +370,8 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.33,
-                "draw": 5.7,
+                "home": 1.32,
+                "draw": 5.6,
                 "away": 7
             }
         },
@@ -445,9 +445,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.85,
+                "home": 2.9,
                 "draw": 3.8,
-                "away": 2.25
+                "away": 2.2
             }
         },
         {
@@ -520,9 +520,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.4,
+                "home": 2.35,
                 "draw": 3.5,
-                "away": 2.7
+                "away": 2.8
             }
         },
         {
@@ -595,9 +595,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 4.5,
-                "draw": 4.5,
-                "away": 1.59
+                "home": 4.4,
+                "draw": 4.7,
+                "away": 1.57
             }
         },
         {
@@ -745,84 +745,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.18,
-                "draw": 7.5,
-                "away": 8.5
-            }
-        },
-        {
-            "home": "Vallecano",
-            "away": "Ath. Bilbao",
-            "datetime": "Nie zakończone",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "zsIUF5yo",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/ath-bilbao-IP5zl0cJ/vallecano-8bcjFy6O/?mid=zsIUF5yo",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 14,
-                "btts_pct": 64,
-                "over15_pct": 79,
-                "over25_pct": 57,
-                "over35_pct": 29,
-                "avg_goals_scored": 1.43,
-                "avg_goals_conceded": 1.64,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "W",
-                    "L",
-                    "L",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 73,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 0.8,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "D",
-                    "W",
-                    "W",
-                    "L",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 3,
-                "draw": 3.2,
-                "away": 2.45
+                "home": null,
+                "draw": null,
+                "away": null
             }
         },
         {
@@ -895,9 +820,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.7,
-                "draw": 3.4,
-                "away": 2
+                "home": 4,
+                "draw": 3.5,
+                "away": 1.95
             }
         },
         {
@@ -1017,12 +942,12 @@
             },
             "away_stats": {
                 "total_matches": 14,
-                "btts_pct": 64,
+                "btts_pct": 57,
                 "over15_pct": 79,
-                "over25_pct": 57,
-                "over35_pct": 29,
-                "avg_goals_scored": 1.43,
-                "avg_goals_conceded": 1.64,
+                "over25_pct": 64,
+                "over35_pct": 36,
+                "avg_goals_scored": 1.36,
+                "avg_goals_conceded": 1.93,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1032,11 +957,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "L",
                     "W",
                     "W",
                     "L",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1045,9 +970,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.59,
-                "draw": 4.2,
-                "away": 4.8
+                "home": 1.61,
+                "draw": 4.1,
+                "away": 4.7
             }
         },
         {
@@ -1120,8 +1045,8 @@
             },
             "h2h": [],
             "odds": {
-                "home": 13,
-                "draw": 9.5,
+                "home": 15,
+                "draw": 10,
                 "away": 1.1
             }
         },
@@ -1139,12 +1064,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 80,
+                "btts_pct": 60,
+                "over15_pct": 73,
                 "over25_pct": 53,
                 "over35_pct": 40,
-                "avg_goals_scored": 2.13,
-                "avg_goals_conceded": 1.53,
+                "avg_goals_scored": 2.07,
+                "avg_goals_conceded": 1.47,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1154,11 +1079,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "D",
                     "W",
                     "W",
                     "L",
-                    "W",
-                    "D"
+                    "W"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1196,7 +1121,7 @@
             "h2h": [],
             "odds": {
                 "home": 1.33,
-                "draw": 5.6,
+                "draw": 5.7,
                 "away": 6.5
             }
         },
@@ -1319,9 +1244,9 @@
                 "total_matches": 15,
                 "btts_pct": 47,
                 "over15_pct": 73,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 1.87,
+                "over25_pct": 47,
+                "over35_pct": 33,
+                "avg_goals_scored": 2.07,
                 "avg_goals_conceded": 0.8,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1332,11 +1257,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "W",
                     "W",
-                    "L",
-                    "D"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1345,9 +1270,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.1,
-                "draw": 3.4,
-                "away": 2.2
+                "home": 3.2,
+                "draw": 3.3,
+                "away": 2.25
             }
         },
         {
@@ -1421,8 +1346,8 @@
             "h2h": [],
             "odds": {
                 "home": 1.53,
-                "draw": 4.1,
-                "away": 5.5
+                "draw": 4.2,
+                "away": 5.7
             }
         },
         {
@@ -1495,9 +1420,84 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.13,
+                "home": 1.11,
                 "draw": 8.5,
-                "away": 13
+                "away": 14
+            }
+        },
+        {
+            "home": "Espanyol",
+            "away": "Celta Vigo",
+            "datetime": "14.12. 20:00",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "4O8BPDqL",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/celta-vigo-8pvUZFhf/espanyol-QFfPdh1J/?mid=4O8BPDqL",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 60,
+                "over15_pct": 67,
+                "over25_pct": 47,
+                "over35_pct": 20,
+                "avg_goals_scored": 1.07,
+                "avg_goals_conceded": 1.33,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "D",
+                    "W",
+                    "D",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 53,
+                "over15_pct": 73,
+                "over25_pct": 73,
+                "over35_pct": 20,
+                "avg_goals_scored": 1.33,
+                "avg_goals_conceded": 1.33,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "L",
+                    "L",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.55,
+                "draw": 3.1,
+                "away": 2.8
             }
         }
     ],
@@ -1664,24 +1664,24 @@
             "league_id": "laliga"
         },
         {
+            "team": "Ath. Bilbao",
+            "points": "23",
+            "rank": 6,
+            "url": "https://www.flashscore.pl/druzyna/ath-bilbao/IP5zl0cJ/",
+            "league_id": "laliga"
+        },
+        {
             "team": "Real Sociedad",
             "points": "22",
-            "rank": 6,
+            "rank": 7,
             "url": "https://www.flashscore.pl/druzyna/real-sociedad/jNvak2f3/",
             "league_id": "laliga"
         },
         {
             "team": "Villarreal",
             "points": "21",
-            "rank": 7,
-            "url": "https://www.flashscore.pl/druzyna/villarreal/lUatW5jE/",
-            "league_id": "laliga"
-        },
-        {
-            "team": "Ath. Bilbao",
-            "points": "20",
             "rank": 8,
-            "url": "https://www.flashscore.pl/druzyna/ath-bilbao/IP5zl0cJ/",
+            "url": "https://www.flashscore.pl/druzyna/villarreal/lUatW5jE/",
             "league_id": "laliga"
         },
         {
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-09 03:58"
+    "updated": "2026-12-09 20:48"
 }
