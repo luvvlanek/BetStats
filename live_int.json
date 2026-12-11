@@ -520,110 +520,6 @@
                 }
             }
         },
-        "TSG Hoffenheim_FC Augsburg": {
-            "home": "TSG Hoffenheim",
-            "away": "FC Augsburg",
-            "is_live": false,
-            "is_finished": true,
-            "score": "0:4",
-            "stage": "Koniec",
-            "datetime": "29.11. 16:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_OjUY8NJE",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/hoffenheim-hQAtP9Sl/?mid=OjUY8NJE",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        "SC Freiburg_RB Lipsk": {
-            "home": "SC Freiburg",
-            "away": "RB Lipsk",
-            "is_live": false,
-            "is_finished": true,
-            "score": "2:2",
-            "stage": "Koniec",
-            "datetime": "29.11. 14:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_UmXt71lR",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/rb-leipzig-KbS1suSm/?mid=UmXt71lR",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
         "VfB Stuttgart_Eintracht Frankfurt": {
             "home": "VfB Stuttgart",
             "away": "Eintracht Frankfurt",
@@ -1966,5 +1862,5 @@
             "match_stats": null
         }
     },
-    "updated": "2026-12-10 14:16:06"
+    "updated": "2026-12-11 09:31:24"
 }
