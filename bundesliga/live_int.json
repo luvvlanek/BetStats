@@ -1,5 +1,57 @@
 {
     "matches": {
+        "Hamburger SV_FC Schalke 04": {
+            "home": "Hamburger SV",
+            "away": "FC Schalke 04",
+            "is_live": false,
+            "is_finished": true,
+            "score": "1:3",
+            "stage": "Koniec",
+            "datetime": "11.12. 19:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_rHtxRGdc",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/hamburger-v9k3aY5F/schalke-0Ija0Ej9/?mid=rHtxRGdc",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Elversberg_VfB Stuttgart": {
             "home": "Elversberg",
             "away": "VfB Stuttgart",
@@ -520,6 +572,110 @@
                 }
             }
         },
+        "TSG Hoffenheim_FC Augsburg": {
+            "home": "TSG Hoffenheim",
+            "away": "FC Augsburg",
+            "is_live": false,
+            "is_finished": true,
+            "score": "0:4",
+            "stage": "Koniec",
+            "datetime": "29.11. 16:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_OjUY8NJE",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/hoffenheim-hQAtP9Sl/?mid=OjUY8NJE",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        "SC Freiburg_RB Lipsk": {
+            "home": "SC Freiburg",
+            "away": "RB Lipsk",
+            "is_live": false,
+            "is_finished": true,
+            "score": "2:2",
+            "stage": "Koniec",
+            "datetime": "29.11. 14:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_UmXt71lR",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/rb-leipzig-KbS1suSm/?mid=UmXt71lR",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "VfB Stuttgart_Eintracht Frankfurt": {
             "home": "VfB Stuttgart",
             "away": "Eintracht Frankfurt",
@@ -637,44 +793,7 @@
             "league_flag": "🇩🇪",
             "match_id": "g_1_QJIC1uCl",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/mainz-EuakNmc1/union-berlin-pzHW4oaE/?mid=QJIC1uCl",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Hamburger SV_Bayern Monachium": {
             "home": "Hamburger SV",
@@ -856,35 +975,57 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/bayern-nVp0wiqd/koln-WG9pOTse/?mid=zZPQYkxo",
             "match_stats": null
         },
-        "TSG Hoffenheim_FC Schalke 04": {
-            "home": "TSG Hoffenheim",
-            "away": "FC Schalke 04",
+        "Elche_Sevilla": {
+            "home": "Elche",
+            "away": "Sevilla",
             "is_live": false,
             "is_finished": true,
-            "score": "2:1",
+            "score": "0:0",
             "stage": "Koniec",
-            "datetime": "08.11. 18:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_EJeFRYUH",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/hoffenheim-hQAtP9Sl/schalke-0Ija0Ej9/?mid=EJeFRYUH",
-            "match_stats": null
-        },
-        "SC Freiburg_Union Berlin": {
-            "home": "SC Freiburg",
-            "away": "Union Berlin",
-            "is_live": false,
-            "is_finished": true,
-            "score": "2:0",
-            "stage": "Koniec",
-            "datetime": "08.11. 16:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_nXgNPCaU",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/union-berlin-pzHW4oaE/?mid=nXgNPCaU",
-            "match_stats": null
+            "datetime": "11.12. 20:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_db53RZE8",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elche-4jl02tPF/sevilla-h8oAv4Ts/?mid=db53RZE8",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
         },
         "Vallecano_Ath. Bilbao": {
             "home": "Vallecano",
@@ -1627,44 +1768,7 @@
             "league_flag": "🇪🇸",
             "match_id": "g_1_lfJ3IJEt",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/real-sociedad-jNvak2f3/sevilla-h8oAv4Ts/?mid=lfJ3IJEt",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Celta Vigo_Villarreal": {
             "home": "Celta Vigo",
@@ -1845,22 +1949,7 @@
             "match_id": "g_1_QJ4RzMV0",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/racing-santander-nVpEwOrl/real-sociedad-jNvak2f3/?mid=QJ4RzMV0",
             "match_stats": null
-        },
-        "Barcelona_Villarreal": {
-            "home": "Barcelona",
-            "away": "Villarreal",
-            "is_live": false,
-            "is_finished": true,
-            "score": "3:2",
-            "stage": "Koniec",
-            "datetime": "22.11. 13:00",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_lKKgMMG7",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/barcelona-SKbpVP5K/villarreal-lUatW5jE/?mid=lKKgMMG7",
-            "match_stats": null
         }
     },
-    "updated": "2026-12-11 09:31:24"
+    "updated": "2026-12-12 06:00:02"
 }
