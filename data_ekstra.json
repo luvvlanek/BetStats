@@ -1,84 +1,9 @@
 {
     "matches": [
         {
-            "home": "Korona Kielce",
-            "away": "Jagiellonia Białystok",
-            "datetime": "13.12. 11:15",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "K44z4d0c",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/jagiellonia-bialystok-lIDaZJTc/korona-kielce-pp78XcbA/?mid=K44z4d0c",
-            "league_id": "ekstraklasa",
-            "league_name": "PKO BP Ekstraklasa",
-            "league_flag": "🇵🇱",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 73,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 0.93,
-                "avg_goals_conceded": 1.93,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "L",
-                    "L",
-                    "L",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 67,
-                "over25_pct": 60,
-                "over35_pct": 40,
-                "avg_goals_scored": 1.67,
-                "avg_goals_conceded": 1.13,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "D",
-                    "W",
-                    "W",
-                    "W",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": null,
-                "draw": null,
-                "away": null
-            }
-        },
-        {
             "home": "Cracovia",
             "away": "Lech Poznań",
-            "datetime": "13.12. 13:45",
+            "datetime": "13:45",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -153,7 +78,7 @@
         {
             "home": "GKS Katowice",
             "away": "Wisła Kraków",
-            "datetime": "13.12. 16:30",
+            "datetime": "16:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -751,24 +676,99 @@
             }
         },
         {
-            "home": "Stal Mielec",
-            "away": "Unia Skierniewice",
-            "datetime": "13.12. 11:00",
+            "home": "Zagłębie Lubin",
+            "away": "Legia Warszawa",
+            "datetime": "30.01.2027",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
-            "match_id": "8Ah5l3Ta",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/stal-mielec-pxXiDZkQ/unia-skierniewice-l42F3w54/?mid=8Ah5l3Ta",
-            "league_id": "betclic-1-liga",
-            "league_name": "Betclic 1. Liga",
+            "match_id": "jsEyT3ZP",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/legia-warszawa-K6kUepBs/zaglebie-lubin-tlYOere0/?mid=jsEyT3ZP",
+            "league_id": "ekstraklasa",
+            "league_name": "PKO BP Ekstraklasa",
             "league_flag": "🇵🇱",
             "home_stats": {
-                "total_matches": 14,
-                "btts_pct": 57,
-                "over15_pct": 86,
-                "over25_pct": 57,
-                "over35_pct": 36,
-                "avg_goals_scored": 1.36,
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 67,
+                "over25_pct": 40,
+                "over35_pct": 33,
+                "avg_goals_scored": 1.27,
+                "avg_goals_conceded": 1.2,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "W",
+                    "D",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 73,
+                "over15_pct": 87,
+                "over25_pct": 47,
+                "over35_pct": 40,
+                "avg_goals_scored": 2.07,
+                "avg_goals_conceded": 1.2,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "D",
+                    "W",
+                    "W",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": null,
+                "draw": null,
+                "away": null
+            }
+        },
+        {
+            "home": "Korona Kielce",
+            "away": "Jagiellonia Białystok",
+            "datetime": "52",
+            "status": "live",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "K44z4d0c",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/jagiellonia-bialystok-lIDaZJTc/korona-kielce-pp78XcbA/?mid=K44z4d0c",
+            "league_id": "ekstraklasa",
+            "league_name": "PKO BP Ekstraklasa",
+            "league_flag": "🇵🇱",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 73,
+                "over25_pct": 40,
+                "over35_pct": 27,
+                "avg_goals_scored": 0.93,
                 "avg_goals_conceded": 1.93,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -779,11 +779,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
-                    "D",
                     "W",
-                    "D",
-                    "W",
-                    "W"
+                    "L",
+                    "L",
+                    "L",
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -792,12 +792,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 60,
+                "btts_pct": 47,
                 "over15_pct": 67,
-                "over25_pct": 47,
+                "over25_pct": 60,
                 "over35_pct": 40,
-                "avg_goals_scored": 1.33,
-                "avg_goals_conceded": 1.53,
+                "avg_goals_scored": 1.67,
+                "avg_goals_conceded": 1.13,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -809,9 +809,9 @@
                 "form": [
                     "D",
                     "W",
-                    "D",
-                    "L",
-                    "W"
+                    "W",
+                    "W",
+                    "D"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -828,7 +828,7 @@
         {
             "home": "Polonia Warszawa",
             "away": "Puszcza Niepołomice",
-            "datetime": "13.12. 13:30",
+            "datetime": "13:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -903,7 +903,7 @@
         {
             "home": "ŁKS Łódź",
             "away": "Pogoń Siedlce",
-            "datetime": "13.12. 16:00",
+            "datetime": "16:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -942,12 +942,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 67,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 1.13,
-                "avg_goals_conceded": 1.47,
+                "btts_pct": 53,
+                "over15_pct": 80,
+                "over25_pct": 60,
+                "over35_pct": 47,
+                "avg_goals_scored": 1.47,
+                "avg_goals_conceded": 2.0,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -957,11 +957,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
-                    "L",
-                    "L",
-                    "D",
                     "W",
-                    "D"
+                    "L",
+                    "L",
+                    "L",
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1092,12 +1092,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 67,
-                "over25_pct": 40,
-                "over35_pct": 27,
-                "avg_goals_scored": 1.13,
-                "avg_goals_conceded": 1.47,
+                "btts_pct": 53,
+                "over15_pct": 80,
+                "over25_pct": 60,
+                "over35_pct": 47,
+                "avg_goals_scored": 1.47,
+                "avg_goals_conceded": 2.0,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1107,11 +1107,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
-                    "L",
-                    "L",
-                    "D",
                     "W",
-                    "D"
+                    "L",
+                    "L",
+                    "L",
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1467,12 +1467,59 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 67,
-                "over25_pct": 40,
+                "btts_pct": 53,
+                "over15_pct": 80,
+                "over25_pct": 60,
+                "over35_pct": 47,
+                "avg_goals_scored": 1.47,
+                "avg_goals_conceded": 2.0,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": null,
+                "draw": null,
+                "away": null
+            }
+        },
+        {
+            "home": "Stal Rzeszów",
+            "away": "Arka Gdynia",
+            "datetime": "06.02.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "MiVHFuSb",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/arka-gdynia-feEez0Ei/stal-rzeszow-IkpY1q92/?mid=MiVHFuSb",
+            "league_id": "betclic-1-liga",
+            "league_name": "Betclic 1. Liga",
+            "league_flag": "🇵🇱",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 60,
+                "over15_pct": 80,
+                "over25_pct": 73,
                 "over35_pct": 27,
-                "avg_goals_scored": 1.13,
-                "avg_goals_conceded": 1.47,
+                "avg_goals_scored": 1.73,
+                "avg_goals_conceded": 1.33,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1483,10 +1530,113 @@
                 "avg_offsides": 0,
                 "form": [
                     "L",
+                    "W",
+                    "L",
+                    "W",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 80,
+                "over15_pct": 93,
+                "over25_pct": 87,
+                "over35_pct": 40,
+                "avg_goals_scored": 1.73,
+                "avg_goals_conceded": 1.53,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
                     "L",
                     "D",
                     "W",
-                    "D"
+                    "W",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": null,
+                "draw": null,
+                "away": null
+            }
+        },
+        {
+            "home": "Stal Mielec",
+            "away": "Unia Skierniewice",
+            "datetime": "77",
+            "status": "live",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "8Ah5l3Ta",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/stal-mielec-pxXiDZkQ/unia-skierniewice-l42F3w54/?mid=8Ah5l3Ta",
+            "league_id": "betclic-1-liga",
+            "league_name": "Betclic 1. Liga",
+            "league_flag": "🇵🇱",
+            "home_stats": {
+                "total_matches": 14,
+                "btts_pct": 57,
+                "over15_pct": 86,
+                "over25_pct": 57,
+                "over35_pct": 36,
+                "avg_goals_scored": 1.36,
+                "avg_goals_conceded": 1.93,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "W",
+                    "D",
+                    "W",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 60,
+                "over15_pct": 67,
+                "over25_pct": 47,
+                "over35_pct": 40,
+                "avg_goals_scored": 1.33,
+                "avg_goals_conceded": 1.53,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "W",
+                    "D",
+                    "L",
+                    "W"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1546,7 +1696,7 @@
         },
         {
             "team": "Jagiellonia Białystok",
-            "points": "27",
+            "points": "28",
             "rank": 7,
             "url": "https://www.flashscore.pl/druzyna/jagiellonia-bialystok/lIDaZJTc/",
             "league_id": "ekstraklasa"
@@ -1566,31 +1716,31 @@
             "league_id": "ekstraklasa"
         },
         {
+            "team": "Korona Kielce",
+            "points": "22",
+            "rank": 10,
+            "url": "https://www.flashscore.pl/druzyna/korona-kielce/pp78XcbA/",
+            "league_id": "ekstraklasa"
+        },
+        {
             "team": "Raków Częstochowa",
             "points": "21",
-            "rank": 10,
+            "rank": 11,
             "url": "https://www.flashscore.pl/druzyna/rakow-czestochowa/SQOrbYim/",
             "league_id": "ekstraklasa"
         },
         {
             "team": "Cracovia",
             "points": "21",
-            "rank": 11,
+            "rank": 12,
             "url": "https://www.flashscore.pl/druzyna/cracovia/KvXSf2A6/",
             "league_id": "ekstraklasa"
         },
         {
             "team": "Motor Lublin",
             "points": "21",
-            "rank": 12,
-            "url": "https://www.flashscore.pl/druzyna/motor-lublin/IoLk2VlL/",
-            "league_id": "ekstraklasa"
-        },
-        {
-            "team": "Korona Kielce",
-            "points": "21",
             "rank": 13,
-            "url": "https://www.flashscore.pl/druzyna/korona-kielce/pp78XcbA/",
+            "url": "https://www.flashscore.pl/druzyna/motor-lublin/IoLk2VlL/",
             "league_id": "ekstraklasa"
         },
         {
@@ -1692,24 +1842,24 @@
             "league_id": "betclic-1-liga"
         },
         {
+            "team": "Stal Mielec",
+            "points": "25",
+            "rank": 10,
+            "url": "https://www.flashscore.pl/druzyna/stal-mielec/pxXiDZkQ/",
+            "league_id": "betclic-1-liga"
+        },
+        {
             "team": "Pogoń Grodzisk Mazowiecki",
             "points": "24",
-            "rank": 10,
+            "rank": 11,
             "url": "https://www.flashscore.pl/druzyna/pogon-grodzisk-mazowiecki/4nBQsDq2/",
             "league_id": "betclic-1-liga"
         },
         {
             "team": "Stal Rzeszów",
             "points": "24",
-            "rank": 11,
-            "url": "https://www.flashscore.pl/druzyna/stal-rzeszow/IkpY1q92/",
-            "league_id": "betclic-1-liga"
-        },
-        {
-            "team": "Stal Mielec",
-            "points": "24",
             "rank": 12,
-            "url": "https://www.flashscore.pl/druzyna/stal-mielec/pxXiDZkQ/",
+            "url": "https://www.flashscore.pl/druzyna/stal-rzeszow/IkpY1q92/",
             "league_id": "betclic-1-liga"
         },
         {
@@ -1727,17 +1877,17 @@
             "league_id": "betclic-1-liga"
         },
         {
-            "team": "Pogoń Siedlce",
+            "team": "Unia Skierniewice",
             "points": "20",
             "rank": 15,
-            "url": "https://www.flashscore.pl/druzyna/pogon-siedlce/d6IVB42i/",
+            "url": "https://www.flashscore.pl/druzyna/unia-skierniewice/l42F3w54/",
             "league_id": "betclic-1-liga"
         },
         {
-            "team": "Unia Skierniewice",
-            "points": "19",
+            "team": "Pogoń Siedlce",
+            "points": "20",
             "rank": 16,
-            "url": "https://www.flashscore.pl/druzyna/unia-skierniewice/l42F3w54/",
+            "url": "https://www.flashscore.pl/druzyna/pogon-siedlce/d6IVB42i/",
             "league_id": "betclic-1-liga"
         },
         {
@@ -1767,5 +1917,5 @@
             "flag": "🇵🇱"
         }
     ],
-    "updated": "2026-12-12 22:03"
+    "updated": "2026-12-13 12:40"
 }
