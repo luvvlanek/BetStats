@@ -991,6 +991,58 @@
             "match_stats": null
         },
         {
+            "home": "Espanyol",
+            "away": "Celta Vigo",
+            "score": "1:1",
+            "datetime": "14.12. 20:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "is_finished": true,
+            "is_live": false,
+            "stage": "Koniec",
+            "match_id": "g_1_4O8BPDqL",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/celta-vigo-8pvUZFhf/espanyol-QFfPdh1J/?mid=4O8BPDqL",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
             "home": "Real Madryt",
             "away": "Osasuna",
             "score": "5:0",
@@ -1731,44 +1783,7 @@
             "stage": "Koniec",
             "match_id": "g_1_lEq1ESJM",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elche-4jl02tPF/osasuna-ETdxjU8a/?mid=lEq1ESJM",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         {
             "home": "Barcelona",
@@ -1949,22 +1964,7 @@
             "match_id": "g_1_dKMBGcqg",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/osasuna-ETdxjU8a/valencia-CQeaytrD/?mid=dKMBGcqg",
             "match_stats": null
-        },
-        {
-            "home": "Real Madryt",
-            "away": "Alaves",
-            "score": "1:2",
-            "datetime": "28.11. 20:00",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "is_finished": true,
-            "is_live": false,
-            "stage": "Koniec",
-            "match_id": "g_1_KvqfbGTO",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/alaves-hxt57t2q/real-madryt-W8mj7MDD/?mid=KvqfbGTO",
-            "match_stats": null
         }
     ],
-    "updated": "2026-12-14 08:02"
+    "updated": "2026-12-15 10:16"
 }
