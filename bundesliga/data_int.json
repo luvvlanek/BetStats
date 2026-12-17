@@ -295,9 +295,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.8,
+                "home": 1.75,
                 "draw": 4,
-                "away": 4
+                "away": 4.1
             }
         },
         {
@@ -370,9 +370,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.65,
+                "home": 1.62,
                 "draw": 4.5,
-                "away": 4.5
+                "away": 4.75
             }
         },
         {
@@ -839,12 +839,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 33,
+                "btts_pct": 40,
                 "over15_pct": 67,
                 "over25_pct": 53,
-                "over35_pct": 33,
-                "avg_goals_scored": 1.47,
-                "avg_goals_conceded": 1.27,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.6,
+                "avg_goals_conceded": 1.0,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -854,11 +854,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "W",
                     "W",
-                    "D",
-                    "W"
+                    "D"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -917,9 +917,9 @@
                 "btts_pct": 40,
                 "over15_pct": 93,
                 "over25_pct": 47,
-                "over35_pct": 33,
-                "avg_goals_scored": 1.47,
-                "avg_goals_conceded": 1.87,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.4,
+                "avg_goals_conceded": 1.67,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -930,10 +930,10 @@
                 "avg_offsides": 0,
                 "form": [
                     "L",
+                    "L",
                     "W",
                     "W",
-                    "D",
-                    "W"
+                    "D"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1020,9 +1020,9 @@
                 "btts_pct": 73,
                 "over15_pct": 93,
                 "over25_pct": 73,
-                "over35_pct": 53,
-                "avg_goals_scored": 2.07,
-                "avg_goals_conceded": 1.8,
+                "over35_pct": 47,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 1.73,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1034,7 +1034,7 @@
                 "form": [
                     "W",
                     "W",
-                    "L",
+                    "W",
                     "L",
                     "L"
                 ],
@@ -1167,12 +1167,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 53,
+                "btts_pct": 47,
                 "over15_pct": 87,
                 "over25_pct": 47,
-                "over35_pct": 20,
-                "avg_goals_scored": 1.8,
-                "avg_goals_conceded": 1.27,
+                "over35_pct": 27,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 1.2,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1182,11 +1182,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "D",
                     "L",
-                    "L",
-                    "W"
+                    "L"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1195,7 +1195,7 @@
             },
             "h2h": [],
             "odds": {
-                "home": 4.2,
+                "home": 4.1,
                 "draw": 3.6,
                 "away": 1.85
             }
@@ -1214,12 +1214,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 73,
+                "btts_pct": 67,
                 "over15_pct": 80,
                 "over25_pct": 67,
-                "over35_pct": 40,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 1.6,
+                "over35_pct": 33,
+                "avg_goals_scored": 1.73,
+                "avg_goals_conceded": 1.47,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1229,9 +1229,9 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
-                    "D",
-                    "D",
                     "W",
+                    "D",
+                    "D",
                     "W",
                     "W"
                 ],
@@ -1364,11 +1364,11 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 73,
-                "over15_pct": 80,
-                "over25_pct": 60,
+                "btts_pct": 80,
+                "over15_pct": 87,
+                "over25_pct": 67,
                 "over35_pct": 40,
-                "avg_goals_scored": 1.33,
+                "avg_goals_scored": 1.47,
                 "avg_goals_conceded": 1.67,
                 "avg_corners": 0,
                 "avg_yellow": 0,
@@ -1379,10 +1379,10 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "D",
                     "W",
                     "W",
-                    "L",
                     "L"
                 ],
                 "corners_per_match": [],
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-16 17:26"
+    "updated": "2026-12-17 00:23"
 }
