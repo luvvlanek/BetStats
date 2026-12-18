@@ -1,5 +1,57 @@
 {
     "matches": {
+        "Bayern Monachium_Werder Brema": {
+            "home": "Bayern Monachium",
+            "away": "Werder Brema",
+            "is_live": false,
+            "is_finished": true,
+            "score": "2:0",
+            "stage": "Koniec",
+            "datetime": "Koniec",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_S4nVFjld",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/bayern-nVp0wiqd/bremen-Ig1f1fy3/?mid=S4nVFjld",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Werder Brema_Bayer Leverkusen": {
             "home": "Werder Brema",
             "away": "Bayer Leverkusen",
@@ -520,6 +572,58 @@
                 }
             }
         },
+        "FC Schalke 04_Borussia Dortmund": {
+            "home": "FC Schalke 04",
+            "away": "Borussia Dortmund",
+            "is_live": false,
+            "is_finished": true,
+            "score": "0:1",
+            "stage": "Koniec",
+            "datetime": "06.12. 14:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_QLPayD23",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/schalke-0Ija0Ej9/?mid=QLPayD23",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "Eintracht Frankfurt_Werder Brema": {
             "home": "Eintracht Frankfurt",
             "away": "Werder Brema",
@@ -689,44 +793,7 @@
             "league_flag": "🇩🇪",
             "match_id": "g_1_OGa0CdQ6",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/mainz-EuakNmc1/rb-leipzig-KbS1suSm/?mid=OGa0CdQ6",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "SC Freiburg_TSG Hoffenheim": {
             "home": "SC Freiburg",
@@ -906,36 +973,6 @@
             "league_flag": "🇩🇪",
             "match_id": "g_1_Y3CEL03K",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/b-monchengladbach-88HSzjDr/bremen-Ig1f1fy3/?mid=Y3CEL03K",
-            "match_stats": null
-        },
-        "Werder Brema_Hamburger SV": {
-            "home": "Werder Brema",
-            "away": "Hamburger SV",
-            "is_live": false,
-            "is_finished": true,
-            "score": "4:0",
-            "stage": "Koniec",
-            "datetime": "22.11. 16:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_n9yfdpz9",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/bremen-Ig1f1fy3/hamburger-v9k3aY5F/?mid=n9yfdpz9",
-            "match_stats": null
-        },
-        "FC Augsburg_1. FSV Mainz 05": {
-            "home": "FC Augsburg",
-            "away": "1. FSV Mainz 05",
-            "is_live": false,
-            "is_finished": true,
-            "score": "3:1",
-            "stage": "Koniec",
-            "datetime": "22.11. 14:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_tjJShBTG",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/mainz-EuakNmc1/?mid=tjJShBTG",
             "match_stats": null
         },
         "Espanyol_Celta Vigo": {
@@ -1912,7 +1949,22 @@
             "match_id": "g_1_dKMBGcqg",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/osasuna-ETdxjU8a/valencia-CQeaytrD/?mid=dKMBGcqg",
             "match_stats": null
+        },
+        "Real Madryt_Alaves": {
+            "home": "Real Madryt",
+            "away": "Alaves",
+            "is_live": false,
+            "is_finished": true,
+            "score": "1:2",
+            "stage": "Koniec",
+            "datetime": "28.11. 20:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_KvqfbGTO",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/alaves-hxt57t2q/real-madryt-W8mj7MDD/?mid=KvqfbGTO",
+            "match_stats": null
         }
     },
-    "updated": "2026-12-18 12:46:18"
+    "updated": "2026-12-18 22:14:46"
 }

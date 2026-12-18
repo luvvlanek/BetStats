@@ -1,81 +1,6 @@
 {
     "matches": [
         {
-            "home": "Bayern Monachium",
-            "away": "Werder Brema",
-            "datetime": "19:30",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "S4nVFjld",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/bayern-nVp0wiqd/bremen-Ig1f1fy3/?mid=S4nVFjld",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 80,
-                "over15_pct": 87,
-                "over25_pct": 73,
-                "over35_pct": 60,
-                "avg_goals_scored": 2.6,
-                "avg_goals_conceded": 1.53,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "L",
-                    "W",
-                    "W",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 93,
-                "over25_pct": 80,
-                "over35_pct": 67,
-                "avg_goals_scored": 1.8,
-                "avg_goals_conceded": 2.2,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "L",
-                    "D",
-                    "W",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.33,
-                "draw": 6,
-                "away": 7.5
-            }
-        },
-        {
             "home": "1. FSV Mainz 05",
             "away": "1. FC Koeln",
             "datetime": "19.12. 14:30",
@@ -145,9 +70,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.95,
-                "draw": 3.9,
-                "away": 3.6
+                "home": 2,
+                "draw": 3.8,
+                "away": 3.4
             }
         },
         {
@@ -220,9 +145,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.48,
-                "draw": 5.5,
-                "away": 5
+                "home": 1.42,
+                "draw": 5.75,
+                "away": 5.5
             }
         },
         {
@@ -295,9 +220,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.73,
+                "home": 1.7,
                 "draw": 4.1,
-                "away": 4.2
+                "away": 4.33
             }
         },
         {
@@ -370,9 +295,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.62,
+                "home": 1.57,
                 "draw": 4.5,
-                "away": 4.75
+                "away": 5
             }
         },
         {
@@ -445,9 +370,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.95,
-                "draw": 4.1,
-                "away": 3.3
+                "home": 1.91,
+                "draw": 4.2,
+                "away": 3.4
             }
         },
         {
@@ -520,9 +445,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.91,
+                "home": 2,
                 "draw": 3.8,
-                "away": 3.7
+                "away": 3.5
             }
         },
         {
@@ -751,6 +676,81 @@
             }
         },
         {
+            "home": "1. FC Koeln",
+            "away": "SC Freiburg",
+            "datetime": "09.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "YunXvbNO",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/koln-WG9pOTse/?mid=YunXvbNO",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 67,
+                "over15_pct": 87,
+                "over25_pct": 60,
+                "over35_pct": 40,
+                "avg_goals_scored": 1.73,
+                "avg_goals_conceded": 1.53,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "L",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 67,
+                "over15_pct": 87,
+                "over25_pct": 73,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.8,
+                "avg_goals_conceded": 1.2,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "W",
+                    "W",
+                    "D",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.88,
+                "draw": 3.6,
+                "away": 2.2
+            }
+        },
+        {
             "home": "Sevilla",
             "away": "Racing Santander",
             "datetime": "19.12. 13:00",
@@ -820,9 +820,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.55,
+                "home": 1.5,
                 "draw": 4.5,
-                "away": 5.25
+                "away": 5.75
             }
         },
         {
@@ -895,9 +895,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.2,
+                "home": 2.15,
                 "draw": 3.3,
-                "away": 3.4
+                "away": 3.5
             }
         },
         {
@@ -1046,8 +1046,8 @@
             "h2h": [],
             "odds": {
                 "home": 1.13,
-                "draw": 11,
-                "away": 13
+                "draw": 10,
+                "away": 15
             }
         },
         {
@@ -1195,9 +1195,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 4.1,
+                "home": 3.7,
                 "draw": 3.6,
-                "away": 1.85
+                "away": 2
             }
         },
         {
@@ -1270,9 +1270,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.8,
+                "home": 1.75,
                 "draw": 3.7,
-                "away": 4.5
+                "away": 4.75
             }
         },
         {
@@ -1345,9 +1345,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.4,
+                "home": 2.45,
                 "draw": 3.1,
-                "away": 3.2
+                "away": 3.1
             }
         },
         {
@@ -1510,24 +1510,24 @@
             "league_id": "bundesliga"
         },
         {
+            "team": "Bayern Monachium",
+            "points": "29",
+            "rank": 2,
+            "url": "https://www.flashscore.pl/druzyna/bayern/nVp0wiqd/",
+            "league_id": "bundesliga"
+        },
+        {
             "team": "Bayer Leverkusen",
             "points": "28",
-            "rank": 2,
+            "rank": 3,
             "url": "https://www.flashscore.pl/druzyna/leverkusen/4jcj2zMd/",
             "league_id": "bundesliga"
         },
         {
             "team": "SC Freiburg",
             "points": "27",
-            "rank": 3,
-            "url": "https://www.flashscore.pl/druzyna/freiburg/fiEQZ7C7/",
-            "league_id": "bundesliga"
-        },
-        {
-            "team": "Bayern Monachium",
-            "points": "26",
             "rank": 4,
-            "url": "https://www.flashscore.pl/druzyna/bayern/nVp0wiqd/",
+            "url": "https://www.flashscore.pl/druzyna/freiburg/fiEQZ7C7/",
             "league_id": "bundesliga"
         },
         {
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-18 12:46"
+    "updated": "2026-12-18 22:14"
 }
