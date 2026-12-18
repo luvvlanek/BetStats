@@ -520,58 +520,6 @@
                 }
             }
         },
-        "FC Schalke 04_Borussia Dortmund": {
-            "home": "FC Schalke 04",
-            "away": "Borussia Dortmund",
-            "is_live": false,
-            "is_finished": true,
-            "score": "0:1",
-            "stage": "Koniec",
-            "datetime": "06.12. 14:30",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "match_id": "g_1_QLPayD23",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/dortmund-nP1i5US1/schalke-0Ija0Ej9/?mid=QLPayD23",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
         "Eintracht Frankfurt_Werder Brema": {
             "home": "Eintracht Frankfurt",
             "away": "Werder Brema",
@@ -1966,5 +1914,5 @@
             "match_stats": null
         }
     },
-    "updated": "2026-12-18 05:08:41"
+    "updated": "2026-12-18 12:46:18"
 }
