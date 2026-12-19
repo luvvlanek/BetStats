@@ -1,306 +1,6 @@
 {
     "matches": [
         {
-            "home": "1. FSV Mainz 05",
-            "away": "1. FC Koeln",
-            "datetime": "14:30",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "xIUASTX1",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/koln-WG9pOTse/mainz-EuakNmc1/?mid=xIUASTX1",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 87,
-                "over25_pct": 80,
-                "over35_pct": 60,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 2.0,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "W",
-                    "W",
-                    "L",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 87,
-                "over25_pct": 60,
-                "over35_pct": 40,
-                "avg_goals_scored": 1.73,
-                "avg_goals_conceded": 1.53,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "L",
-                    "L",
-                    "W",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 2,
-                "draw": 3.9,
-                "away": 3.3
-            }
-        },
-        {
-            "home": "Bayer Leverkusen",
-            "away": "Eintracht Frankfurt",
-            "datetime": "14:30",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "SOxPyYAF",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/frankfurt-8vndvXTk/leverkusen-4jcj2zMd/?mid=SOxPyYAF",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 93,
-                "over25_pct": 80,
-                "over35_pct": 47,
-                "avg_goals_scored": 2.6,
-                "avg_goals_conceded": 1.27,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "W",
-                    "W",
-                    "L",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 80,
-                "over25_pct": 80,
-                "over35_pct": 73,
-                "avg_goals_scored": 2.07,
-                "avg_goals_conceded": 1.67,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "D",
-                    "W",
-                    "W",
-                    "D",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.42,
-                "draw": 5.75,
-                "away": 5.5
-            }
-        },
-        {
-            "home": "Elversberg",
-            "away": "Hamburger SV",
-            "datetime": "14:30",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "8KBzqkIr",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elversberg-6in2Eknb/hamburger-v9k3aY5F/?mid=8KBzqkIr",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 80,
-                "over25_pct": 73,
-                "over35_pct": 53,
-                "avg_goals_scored": 1.8,
-                "avg_goals_conceded": 2.07,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "W",
-                    "L",
-                    "L",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 53,
-                "over15_pct": 80,
-                "over25_pct": 67,
-                "over35_pct": 53,
-                "avg_goals_scored": 1.13,
-                "avg_goals_conceded": 2.0,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "W",
-                    "D",
-                    "L",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.67,
-                "draw": 4.2,
-                "away": 4.5
-            }
-        },
-        {
-            "home": "FC Augsburg",
-            "away": "Paderborn",
-            "datetime": "14:30",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "44W2Uk3k",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/paderborn-G2Op923t/?mid=44W2Uk3k",
-            "league_id": "bundesliga",
-            "league_name": "Bundesliga",
-            "league_flag": "🇩🇪",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 87,
-                "over15_pct": 100,
-                "over25_pct": 87,
-                "over35_pct": 73,
-                "avg_goals_scored": 2.4,
-                "avg_goals_conceded": 2.0,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "W",
-                    "W",
-                    "W",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 40,
-                "over15_pct": 60,
-                "over25_pct": 53,
-                "over35_pct": 47,
-                "avg_goals_scored": 1.47,
-                "avg_goals_conceded": 1.53,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "L",
-                    "L",
-                    "W",
-                    "L",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.53,
-                "draw": 4.75,
-                "away": 5.25
-            }
-        },
-        {
             "home": "RB Lipsk",
             "away": "Borussia Dortmund",
             "datetime": "17:30",
@@ -371,8 +71,8 @@
             "h2h": [],
             "odds": {
                 "home": 1.8,
-                "draw": 4.33,
-                "away": 3.5
+                "draw": 4.3,
+                "away": 3.6
             }
         },
         {
@@ -445,9 +145,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2,
-                "draw": 3.75,
-                "away": 3.5
+                "home": 1.95,
+                "draw": 3.6,
+                "away": 3.6
             }
         },
         {
@@ -520,9 +220,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.8,
-                "draw": 4.2,
-                "away": 1.8
+                "home": 3.9,
+                "draw": 4.3,
+                "away": 1.71
             }
         },
         {
@@ -595,9 +295,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.15,
-                "draw": 3.75,
-                "away": 3.1
+                "home": 2.2,
+                "draw": 3.7,
+                "away": 3
             }
         },
         {
@@ -642,12 +342,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 67,
-                "over15_pct": 87,
-                "over25_pct": 80,
-                "over35_pct": 60,
-                "avg_goals_scored": 1.87,
-                "avg_goals_conceded": 2.0,
+                "btts_pct": 73,
+                "over15_pct": 93,
+                "over25_pct": 87,
+                "over35_pct": 67,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 2.13,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -657,10 +357,10 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "D",
                     "L",
                     "W",
                     "W",
-                    "L",
                     "L"
                 ],
                 "corners_per_match": [],
@@ -670,9 +370,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.6,
-                "draw": 4.2,
-                "away": 4.75
+                "home": 1.57,
+                "draw": 4.4,
+                "away": 4.9
             }
         },
         {
@@ -693,8 +393,8 @@
                 "over15_pct": 87,
                 "over25_pct": 60,
                 "over35_pct": 40,
-                "avg_goals_scored": 1.73,
-                "avg_goals_conceded": 1.53,
+                "avg_goals_scored": 1.8,
+                "avg_goals_conceded": 1.4,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -704,11 +404,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "D",
                     "W",
                     "L",
                     "L",
-                    "W",
-                    "D"
+                    "W"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -745,31 +445,31 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.88,
-                "draw": 3.6,
-                "away": 2.2
+                "home": 3,
+                "draw": 3.5,
+                "away": 2.25
             }
         },
         {
-            "home": "Sevilla",
-            "away": "Racing Santander",
-            "datetime": "13:00",
+            "home": "Eintracht Frankfurt",
+            "away": "FC Schalke 04",
+            "datetime": "09.01.2027",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
-            "match_id": "6BmTnssn",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/racing-santander-nVpEwOrl/sevilla-h8oAv4Ts/?mid=6BmTnssn",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
+            "match_id": "0fS9p2gm",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/frankfurt-8vndvXTk/schalke-0Ija0Ej9/?mid=0fS9p2gm",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
             "home_stats": {
-                "total_matches": 14,
-                "btts_pct": 64,
-                "over15_pct": 79,
-                "over25_pct": 64,
-                "over35_pct": 57,
-                "avg_goals_scored": 2.29,
-                "avg_goals_conceded": 1.5,
+                "total_matches": 15,
+                "btts_pct": 67,
+                "over15_pct": 80,
+                "over25_pct": 80,
+                "over35_pct": 73,
+                "avg_goals_scored": 2.07,
+                "avg_goals_conceded": 1.67,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -779,8 +479,8 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "L",
                     "D",
-                    "W",
                     "W",
                     "W",
                     "D"
@@ -792,12 +492,162 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 73,
+                "btts_pct": 40,
+                "over15_pct": 53,
+                "over25_pct": 40,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.0,
+                "avg_goals_conceded": 1.47,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "L",
+                    "D",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 1.53,
+                "draw": 4.5,
+                "away": 5
+            }
+        },
+        {
+            "home": "Paderborn",
+            "away": "RB Lipsk",
+            "datetime": "09.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "dIPlcuwg",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/paderborn-G2Op923t/rb-leipzig-KbS1suSm/?mid=dIPlcuwg",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 67,
+                "over25_pct": 60,
+                "over35_pct": 53,
+                "avg_goals_scored": 1.6,
+                "avg_goals_conceded": 1.67,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "L",
+                    "L",
+                    "L",
+                    "W",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 87,
                 "over15_pct": 100,
-                "over25_pct": 80,
+                "over25_pct": 87,
+                "over35_pct": 80,
+                "avg_goals_scored": 2.6,
+                "avg_goals_conceded": 2.47,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "L",
+                    "D",
+                    "L",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 4.4,
+                "draw": 4.6,
+                "away": 1.61
+            }
+        },
+        {
+            "home": "TSG Hoffenheim",
+            "away": "Elversberg",
+            "datetime": "09.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "fe0x3A9E",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elversberg-6in2Eknb/hoffenheim-hQAtP9Sl/?mid=fe0x3A9E",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "home_stats": {
+                "total_matches": 14,
+                "btts_pct": 64,
+                "over15_pct": 93,
+                "over25_pct": 71,
+                "over35_pct": 43,
+                "avg_goals_scored": 1.86,
+                "avg_goals_conceded": 1.43,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "W",
+                    "D",
+                    "L",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 60,
+                "over15_pct": 80,
+                "over25_pct": 67,
                 "over35_pct": 47,
-                "avg_goals_scored": 1.53,
-                "avg_goals_conceded": 2.27,
+                "avg_goals_scored": 1.67,
+                "avg_goals_conceded": 2.0,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -808,8 +658,83 @@
                 "avg_offsides": 0,
                 "form": [
                     "D",
+                    "W",
+                    "W",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 1.63,
+                "draw": 4.6,
+                "away": 4.1
+            }
+        },
+        {
+            "home": "VfB Stuttgart",
+            "away": "FC Augsburg",
+            "datetime": "09.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "21Dju7H7",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/stuttgart-nJQmYp1B/?mid=21Dju7H7",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 67,
+                "over25_pct": 47,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.33,
+                "avg_goals_conceded": 1.4,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
                     "L",
                     "L",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 87,
+                "over15_pct": 100,
+                "over25_pct": 87,
+                "over35_pct": 73,
+                "avg_goals_scored": 2.33,
+                "avg_goals_conceded": 2.07,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "W",
                     "W",
                     "W"
                 ],
@@ -820,84 +745,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.45,
-                "draw": 5,
-                "away": 6.25
-            }
-        },
-        {
-            "home": "Valencia",
-            "away": "Espanyol",
-            "datetime": "15:15",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "C8jyoLBb",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/espanyol-QFfPdh1J/valencia-CQeaytrD/?mid=C8jyoLBb",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 40,
-                "over15_pct": 67,
-                "over25_pct": 53,
-                "over35_pct": 27,
-                "avg_goals_scored": 1.6,
-                "avg_goals_conceded": 1.0,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "D",
-                    "W",
-                    "W",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 60,
-                "over15_pct": 67,
-                "over25_pct": 40,
-                "over35_pct": 20,
-                "avg_goals_scored": 1.07,
-                "avg_goals_conceded": 1.27,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "D",
-                    "D",
-                    "D",
-                    "W",
-                    "D"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 2.2,
-                "draw": 3.3,
-                "away": 3.4
+                "home": 1.76,
+                "draw": 4.3,
+                "away": 3.3
             }
         },
         {
@@ -970,9 +820,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 3.3,
-                "draw": 3.6,
-                "away": 2.1
+                "home": 3.4,
+                "draw": 3.5,
+                "away": 2.15
             }
         },
         {
@@ -1045,9 +895,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.14,
-                "draw": 10,
-                "away": 13
+                "home": 1.11,
+                "draw": 10.5,
+                "away": 16
             }
         },
         {
@@ -1120,9 +970,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.57,
-                "draw": 4.1,
-                "away": 5.75
+                "home": 1.56,
+                "draw": 4.3,
+                "away": 5.7
             }
         },
         {
@@ -1196,8 +1046,8 @@
             "h2h": [],
             "odds": {
                 "home": 3.6,
-                "draw": 3.6,
-                "away": 2
+                "draw": 3.3,
+                "away": 2.1
             }
         },
         {
@@ -1270,9 +1120,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.75,
-                "draw": 3.7,
-                "away": 4.75
+                "home": 1.8,
+                "draw": 3.6,
+                "away": 4.7
             }
         },
         {
@@ -1422,7 +1272,7 @@
             "odds": {
                 "home": 11,
                 "draw": 7,
-                "away": 1.22
+                "away": 1.21
             }
         },
         {
@@ -1495,32 +1345,257 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.9,
+                "home": 1.87,
                 "draw": 3.8,
-                "away": 3.8
+                "away": 3.7
+            }
+        },
+        {
+            "home": "Vallecano",
+            "away": "Atl. Madryt",
+            "datetime": "02.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "UTpWgGfT",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/vallecano-8bcjFy6O/?mid=UTpWgGfT",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 14,
+                "btts_pct": 50,
+                "over15_pct": 79,
+                "over25_pct": 57,
+                "over35_pct": 29,
+                "avg_goals_scored": 1.21,
+                "avg_goals_conceded": 1.71,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "L",
+                    "L",
+                    "W",
+                    "W",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 87,
+                "over25_pct": 47,
+                "over35_pct": 27,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 1.2,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "D",
+                    "D",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 4.4,
+                "draw": 3.9,
+                "away": 1.71
+            }
+        },
+        {
+            "home": "Levante",
+            "away": "Valencia",
+            "datetime": "02.01.2027",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "GOV8aKQi",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/levante-G8FL0ShI/valencia-CQeaytrD/?mid=GOV8aKQi",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 73,
+                "over15_pct": 87,
+                "over25_pct": 60,
+                "over35_pct": 40,
+                "avg_goals_scored": 1.27,
+                "avg_goals_conceded": 1.87,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "L",
+                    "L",
+                    "L",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 40,
+                "over15_pct": 67,
+                "over25_pct": 53,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.6,
+                "avg_goals_conceded": 1.0,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "D",
+                    "W",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.55,
+                "draw": 3.4,
+                "away": 2.65
+            }
+        },
+        {
+            "home": "Valencia",
+            "away": "Espanyol",
+            "datetime": "90+2",
+            "status": "live",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "C8jyoLBb",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/espanyol-QFfPdh1J/valencia-CQeaytrD/?mid=C8jyoLBb",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 40,
+                "over15_pct": 67,
+                "over25_pct": 53,
+                "over35_pct": 27,
+                "avg_goals_scored": 1.6,
+                "avg_goals_conceded": 1.0,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "D",
+                    "W",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 60,
+                "over15_pct": 67,
+                "over25_pct": 40,
+                "over35_pct": 20,
+                "avg_goals_scored": 1.07,
+                "avg_goals_conceded": 1.27,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "D",
+                    "D",
+                    "D",
+                    "W",
+                    "D"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.25,
+                "draw": 3.1,
+                "away": 3.5
             }
         }
     ],
     "standings": [
         {
+            "team": "Bayer Leverkusen",
+            "points": "31",
+            "rank": 1,
+            "url": "https://www.flashscore.pl/druzyna/leverkusen/4jcj2zMd/",
+            "league_id": "bundesliga"
+        },
+        {
             "team": "Borussia Dortmund",
             "points": "30",
-            "rank": 1,
+            "rank": 2,
             "url": "https://www.flashscore.pl/druzyna/dortmund/nP1i5US1/",
             "league_id": "bundesliga"
         },
         {
             "team": "Bayern Monachium",
             "points": "29",
-            "rank": 2,
-            "url": "https://www.flashscore.pl/druzyna/bayern/nVp0wiqd/",
-            "league_id": "bundesliga"
-        },
-        {
-            "team": "Bayer Leverkusen",
-            "points": "28",
             "rank": 3,
-            "url": "https://www.flashscore.pl/druzyna/leverkusen/4jcj2zMd/",
+            "url": "https://www.flashscore.pl/druzyna/bayern/nVp0wiqd/",
             "league_id": "bundesliga"
         },
         {
@@ -1538,66 +1613,66 @@
             "league_id": "bundesliga"
         },
         {
+            "team": "FC Augsburg",
+            "points": "21",
+            "rank": 6,
+            "url": "https://www.flashscore.pl/druzyna/augsburg/fTVNku3I/",
+            "league_id": "bundesliga"
+        },
+        {
+            "team": "Elversberg",
+            "points": "20",
+            "rank": 7,
+            "url": "https://www.flashscore.pl/druzyna/elversberg/6in2Eknb/",
+            "league_id": "bundesliga"
+        },
+        {
             "team": "Eintracht Frankfurt",
             "points": "20",
-            "rank": 6,
+            "rank": 8,
             "url": "https://www.flashscore.pl/druzyna/frankfurt/8vndvXTk/",
             "league_id": "bundesliga"
         },
         {
             "team": "Werder Brema",
             "points": "19",
-            "rank": 7,
+            "rank": 9,
             "url": "https://www.flashscore.pl/druzyna/bremen/Ig1f1fy3/",
             "league_id": "bundesliga"
         },
         {
-            "team": "Elversberg",
-            "points": "19",
-            "rank": 8,
-            "url": "https://www.flashscore.pl/druzyna/elversberg/6in2Eknb/",
-            "league_id": "bundesliga"
-        },
-        {
-            "team": "FC Augsburg",
-            "points": "18",
-            "rank": 9,
-            "url": "https://www.flashscore.pl/druzyna/augsburg/fTVNku3I/",
+            "team": "1. FC Koeln",
+            "points": "17",
+            "rank": 10,
+            "url": "https://www.flashscore.pl/druzyna/koln/WG9pOTse/",
             "league_id": "bundesliga"
         },
         {
             "team": "VfB Stuttgart",
             "points": "17",
-            "rank": 10,
+            "rank": 11,
             "url": "https://www.flashscore.pl/druzyna/stuttgart/nJQmYp1B/",
             "league_id": "bundesliga"
         },
         {
-            "team": "1. FC Koeln",
-            "points": "16",
-            "rank": 11,
-            "url": "https://www.flashscore.pl/druzyna/koln/WG9pOTse/",
-            "league_id": "bundesliga"
-        },
-        {
             "team": "1. FSV Mainz 05",
-            "points": "16",
+            "points": "17",
             "rank": 12,
             "url": "https://www.flashscore.pl/druzyna/mainz/EuakNmc1/",
             "league_id": "bundesliga"
         },
         {
-            "team": "TSG Hoffenheim",
-            "points": "16",
+            "team": "Hamburger SV",
+            "points": "17",
             "rank": 13,
-            "url": "https://www.flashscore.pl/druzyna/hoffenheim/hQAtP9Sl/",
+            "url": "https://www.flashscore.pl/druzyna/hamburger/v9k3aY5F/",
             "league_id": "bundesliga"
         },
         {
-            "team": "Hamburger SV",
+            "team": "TSG Hoffenheim",
             "points": "16",
             "rank": 14,
-            "url": "https://www.flashscore.pl/druzyna/hamburger/v9k3aY5F/",
+            "url": "https://www.flashscore.pl/druzyna/hoffenheim/hQAtP9Sl/",
             "league_id": "bundesliga"
         },
         {
@@ -1658,7 +1733,7 @@
         },
         {
             "team": "Sevilla",
-            "points": "26",
+            "points": "29",
             "rank": 5,
             "url": "https://www.flashscore.pl/druzyna/sevilla/h8oAv4Ts/",
             "league_id": "laliga"
@@ -1685,38 +1760,38 @@
             "league_id": "laliga"
         },
         {
-            "team": "Alaves",
+            "team": "Espanyol",
             "points": "21",
             "rank": 9,
+            "url": "https://www.flashscore.pl/druzyna/espanyol/QFfPdh1J/",
+            "league_id": "laliga"
+        },
+        {
+            "team": "Alaves",
+            "points": "21",
+            "rank": 10,
             "url": "https://www.flashscore.pl/druzyna/alaves/hxt57t2q/",
             "league_id": "laliga"
         },
         {
             "team": "Racing Santander",
             "points": "21",
-            "rank": 10,
+            "rank": 11,
             "url": "https://www.flashscore.pl/druzyna/racing-santander/nVpEwOrl/",
             "league_id": "laliga"
         },
         {
             "team": "A Coruna",
             "points": "19",
-            "rank": 11,
+            "rank": 12,
             "url": "https://www.flashscore.pl/druzyna/a-coruna/Q51ZzMS6/",
             "league_id": "laliga"
         },
         {
             "team": "Osasuna",
             "points": "19",
-            "rank": 12,
-            "url": "https://www.flashscore.pl/druzyna/osasuna/ETdxjU8a/",
-            "league_id": "laliga"
-        },
-        {
-            "team": "Espanyol",
-            "points": "18",
             "rank": 13,
-            "url": "https://www.flashscore.pl/druzyna/espanyol/QFfPdh1J/",
+            "url": "https://www.flashscore.pl/druzyna/osasuna/ETdxjU8a/",
             "league_id": "laliga"
         },
         {
@@ -1781,5 +1856,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-19 12:12"
+    "updated": "2026-12-19 17:16"
 }
