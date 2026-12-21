@@ -1,18 +1,18 @@
 {
     "matches": {
-        "SC Freiburg_VfB Stuttgart": {
-            "home": "SC Freiburg",
-            "away": "VfB Stuttgart",
+        "FC Schalke 04_B. Moenchengladbach": {
+            "home": "FC Schalke 04",
+            "away": "B. Moenchengladbach",
             "is_live": false,
             "is_finished": true,
             "score": "2:1",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 18:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
-            "match_id": "g_1_zktXZBuS",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/stuttgart-nJQmYp1B/?mid=zktXZBuS",
+            "match_id": "g_1_ClQ4lBfL",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/b-monchengladbach-88HSzjDr/schalke-0Ija0Ej9/?mid=ClQ4lBfL",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -59,7 +59,7 @@
             "is_finished": true,
             "score": "1:5",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 16:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
@@ -104,19 +104,19 @@
                 }
             }
         },
-        "FC Schalke 04_B. Moenchengladbach": {
-            "home": "FC Schalke 04",
-            "away": "B. Moenchengladbach",
+        "SC Freiburg_VfB Stuttgart": {
+            "home": "SC Freiburg",
+            "away": "VfB Stuttgart",
             "is_live": false,
             "is_finished": true,
             "score": "2:1",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 14:30",
             "league_id": "bundesliga",
             "league_name": "Bundesliga",
             "league_flag": "🇩🇪",
-            "match_id": "g_1_ClQ4lBfL",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/b-monchengladbach-88HSzjDr/schalke-0Ija0Ej9/?mid=ClQ4lBfL",
+            "match_id": "g_1_zktXZBuS",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/freiburg-fiEQZ7C7/stuttgart-nJQmYp1B/?mid=zktXZBuS",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -780,6 +780,36 @@
                 }
             }
         },
+        "Paderborn_Elversberg": {
+            "home": "Paderborn",
+            "away": "Elversberg",
+            "is_live": false,
+            "is_finished": true,
+            "score": "1:4",
+            "stage": "Koniec",
+            "datetime": "12.12. 14:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_fwZNHCJq",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elversberg-6in2Eknb/paderborn-G2Op923t/?mid=fwZNHCJq",
+            "match_stats": null
+        },
+        "VfB Stuttgart_Union Berlin": {
+            "home": "VfB Stuttgart",
+            "away": "Union Berlin",
+            "is_live": false,
+            "is_finished": true,
+            "score": "2:1",
+            "stage": "Koniec",
+            "datetime": "12.12. 14:30",
+            "league_id": "bundesliga",
+            "league_name": "Bundesliga",
+            "league_flag": "🇩🇪",
+            "match_id": "g_1_tU14CHs4",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/stuttgart-nJQmYp1B/union-berlin-pzHW4oaE/?mid=tU14CHs4",
+            "match_stats": null
+        },
         "Hamburger SV_FC Schalke 04": {
             "home": "Hamburger SV",
             "away": "FC Schalke 04",
@@ -960,71 +990,19 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/hoffenheim-hQAtP9Sl/?mid=OjUY8NJE",
             "match_stats": null
         },
-        "Vallecano_Malaga": {
-            "home": "Vallecano",
-            "away": "Malaga",
+        "A Coruna_Real Madryt": {
+            "home": "A Coruna",
+            "away": "Real Madryt",
             "is_live": false,
             "is_finished": true,
-            "score": "3:2",
+            "score": "0:3",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 20:00",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
-            "match_id": "g_1_Gn8JSwdU",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/malaga-25tIqYiJ/vallecano-8bcjFy6O/?mid=Gn8JSwdU",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        "Celta Vigo_Atl. Madryt": {
-            "home": "Celta Vigo",
-            "away": "Atl. Madryt",
-            "is_live": false,
-            "is_finished": true,
-            "score": "0:2",
-            "stage": "Koniec",
-            "datetime": "Koniec",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_jagxTnjD",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/celta-vigo-8pvUZFhf/?mid=jagxTnjD",
+            "match_id": "g_1_GvAmz4ct",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/real-madryt-W8mj7MDD/?mid=GvAmz4ct",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -1071,7 +1049,7 @@
             "is_finished": true,
             "score": "2:0",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 17:30",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
@@ -1123,12 +1101,116 @@
             "is_finished": true,
             "score": "1:0",
             "stage": "Koniec",
-            "datetime": "Koniec",
+            "datetime": "20.12. 17:30",
             "league_id": "laliga",
             "league_name": "La Liga",
             "league_flag": "🇪🇸",
             "match_id": "g_1_z963WLd5",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/getafe-dboeiWOt/levante-G8FL0ShI/?mid=z963WLd5",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        "Celta Vigo_Atl. Madryt": {
+            "home": "Celta Vigo",
+            "away": "Atl. Madryt",
+            "is_live": false,
+            "is_finished": true,
+            "score": "0:2",
+            "stage": "Koniec",
+            "datetime": "20.12. 15:15",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_jagxTnjD",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/celta-vigo-8pvUZFhf/?mid=jagxTnjD",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        "Vallecano_Malaga": {
+            "home": "Vallecano",
+            "away": "Malaga",
+            "is_live": false,
+            "is_finished": true,
+            "score": "3:2",
+            "stage": "Koniec",
+            "datetime": "20.12. 13:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_Gn8JSwdU",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/malaga-25tIqYiJ/vallecano-8bcjFy6O/?mid=Gn8JSwdU",
             "match_stats": {
                 "corners": {
                     "home": null,
@@ -1701,44 +1783,7 @@
             "league_flag": "🇪🇸",
             "match_id": "g_1_nBhkIVye",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/barcelona-SKbpVP5K/malaga-25tIqYiJ/?mid=nBhkIVye",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Villarreal_Vallecano": {
             "home": "Villarreal",
@@ -1934,36 +1979,7 @@
             "match_id": "g_1_ppVW86sp",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/racing-santander-nVpEwOrl/?mid=ppVW86sp",
             "match_stats": null
-        },
-        "Alaves_Espanyol": {
-            "home": "Alaves",
-            "away": "Espanyol",
-            "is_live": false,
-            "is_finished": true,
-            "score": "2:2",
-            "stage": "Koniec",
-            "datetime": "04.12. 20:00",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_UXKJEyE5",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/alaves-hxt57t2q/espanyol-QFfPdh1J/?mid=UXKJEyE5",
-            "match_stats": null
-        },
-        "A Coruna_Real Madryt": {
-            "home": "A Coruna",
-            "away": "Real Madryt",
-            "is_live": true,
-            "is_finished": false,
-            "score": "0:3",
-            "stage": "81",
-            "datetime": "81",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_GvAmz4ct",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/real-madryt-W8mj7MDD/?mid=GvAmz4ct"
         }
     },
-    "updated": "2026-12-20 21:48:08"
+    "updated": "2026-12-21 05:14:48"
 }

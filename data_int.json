@@ -753,7 +753,7 @@
         {
             "home": "Ath. Bilbao",
             "away": "Betis",
-            "datetime": "21.12. 20:00",
+            "datetime": "20:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -1214,12 +1214,12 @@
             "league_flag": "🇪🇸",
             "home_stats": {
                 "total_matches": 15,
-                "btts_pct": 73,
+                "btts_pct": 67,
                 "over15_pct": 100,
                 "over25_pct": 93,
-                "over35_pct": 60,
-                "avg_goals_scored": 2.8,
-                "avg_goals_conceded": 1.47,
+                "over35_pct": 53,
+                "avg_goals_scored": 2.73,
+                "avg_goals_conceded": 1.27,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1229,11 +1229,11 @@
                 "avg_fouls": 0,
                 "avg_offsides": 0,
                 "form": [
+                    "W",
                     "L",
                     "W",
                     "W",
-                    "D",
-                    "L"
+                    "D"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1270,9 +1270,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.08,
-                "draw": 10,
-                "away": 26
+                "home": 1.1,
+                "draw": 9.5,
+                "away": 21
             }
         },
         {
@@ -1467,87 +1467,12 @@
             },
             "away_stats": {
                 "total_matches": 15,
-                "btts_pct": 80,
-                "over15_pct": 87,
-                "over25_pct": 67,
-                "over35_pct": 40,
-                "avg_goals_scored": 1.47,
-                "avg_goals_conceded": 1.67,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "D",
-                    "W",
-                    "W",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 1.8,
-                "draw": 3.5,
-                "away": 4.5
-            }
-        },
-        {
-            "home": "A Coruna",
-            "away": "Real Madryt",
-            "datetime": "81",
-            "status": "live",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "GvAmz4ct",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/real-madryt-W8mj7MDD/?mid=GvAmz4ct",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 15,
-                "btts_pct": 80,
-                "over15_pct": 87,
-                "over25_pct": 67,
-                "over35_pct": 40,
-                "avg_goals_scored": 1.47,
-                "avg_goals_conceded": 1.67,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "D",
-                    "W",
-                    "W",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
                 "btts_pct": 73,
-                "over15_pct": 100,
-                "over25_pct": 93,
-                "over35_pct": 60,
-                "avg_goals_scored": 2.8,
-                "avg_goals_conceded": 1.47,
+                "over15_pct": 87,
+                "over25_pct": 73,
+                "over35_pct": 40,
+                "avg_goals_scored": 1.4,
+                "avg_goals_conceded": 1.8,
                 "avg_corners": 0,
                 "avg_yellow": 0,
                 "avg_red": 0,
@@ -1559,9 +1484,9 @@
                 "form": [
                     "L",
                     "W",
-                    "W",
                     "D",
-                    "L"
+                    "W",
+                    "W"
                 ],
                 "corners_per_match": [],
                 "yellow_per_match": [],
@@ -1570,9 +1495,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 12,
-                "draw": 8,
-                "away": 1.18
+                "home": 1.8,
+                "draw": 3.5,
+                "away": 4.5
             }
         }
     ],
@@ -1856,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2026-12-20 21:48"
+    "updated": "2026-12-21 05:14"
 }
