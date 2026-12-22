@@ -990,6 +990,58 @@
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/augsburg-fTVNku3I/hoffenheim-hQAtP9Sl/?mid=OjUY8NJE",
             "match_stats": null
         },
+        "Ath. Bilbao_Betis": {
+            "home": "Ath. Bilbao",
+            "away": "Betis",
+            "is_live": false,
+            "is_finished": true,
+            "score": "2:1",
+            "stage": "Koniec",
+            "datetime": "21.12. 20:00",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "match_id": "g_1_rZkUU8L0",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/ath-bilbao-IP5zl0cJ/betis-vJbTeCGP/?mid=rZkUU8L0",
+            "match_stats": {
+                "corners": {
+                    "home": null,
+                    "away": null
+                },
+                "yellow": {
+                    "home": null,
+                    "away": null
+                },
+                "red": {
+                    "home": null,
+                    "away": null
+                },
+                "shots": {
+                    "home": null,
+                    "away": null
+                },
+                "shots_on_target": {
+                    "home": null,
+                    "away": null
+                },
+                "xg": {
+                    "home": null,
+                    "away": null
+                },
+                "possession": {
+                    "home": null,
+                    "away": null
+                },
+                "fouls": {
+                    "home": null,
+                    "away": null
+                },
+                "offsides": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
         "A Coruna_Real Madryt": {
             "home": "A Coruna",
             "away": "Real Madryt",
@@ -1731,44 +1783,7 @@
             "league_flag": "🇪🇸",
             "match_id": "g_1_fBSBLqRk",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/betis-vJbTeCGP/racing-santander-nVpEwOrl/?mid=fBSBLqRk",
-            "match_stats": {
-                "corners": {
-                    "home": null,
-                    "away": null
-                },
-                "yellow": {
-                    "home": null,
-                    "away": null
-                },
-                "red": {
-                    "home": null,
-                    "away": null
-                },
-                "shots": {
-                    "home": null,
-                    "away": null
-                },
-                "shots_on_target": {
-                    "home": null,
-                    "away": null
-                },
-                "xg": {
-                    "home": null,
-                    "away": null
-                },
-                "possession": {
-                    "home": null,
-                    "away": null
-                },
-                "fouls": {
-                    "home": null,
-                    "away": null
-                },
-                "offsides": {
-                    "home": null,
-                    "away": null
-                }
-            }
+            "match_stats": null
         },
         "Malaga_Barcelona": {
             "home": "Malaga",
@@ -1964,22 +1979,7 @@
             "match_id": "g_1_IBrv7pCd",
             "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/levante-G8FL0ShI/vallecano-8bcjFy6O/?mid=IBrv7pCd",
             "match_stats": null
-        },
-        "Racing Santander_A Coruna": {
-            "home": "Racing Santander",
-            "away": "A Coruna",
-            "is_live": false,
-            "is_finished": true,
-            "score": "1:2",
-            "stage": "Koniec",
-            "datetime": "05.12. 13:00",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "match_id": "g_1_ppVW86sp",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/a-coruna-Q51ZzMS6/racing-santander-nVpEwOrl/?mid=ppVW86sp",
-            "match_stats": null
         }
     },
-    "updated": "2026-12-21 15:09:35"
+    "updated": "2026-12-22 00:43:40"
 }
