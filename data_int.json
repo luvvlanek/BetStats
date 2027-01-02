@@ -751,81 +751,6 @@
             }
         },
         {
-            "home": "Vallecano",
-            "away": "Atl. Madryt",
-            "datetime": "13:00",
-            "status": "scheduled",
-            "live_score": null,
-            "live_minute": null,
-            "match_id": "UTpWgGfT",
-            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/vallecano-8bcjFy6O/?mid=UTpWgGfT",
-            "league_id": "laliga",
-            "league_name": "La Liga",
-            "league_flag": "🇪🇸",
-            "home_stats": {
-                "total_matches": 14,
-                "btts_pct": 50,
-                "over15_pct": 79,
-                "over25_pct": 57,
-                "over35_pct": 29,
-                "avg_goals_scored": 1.21,
-                "avg_goals_conceded": 1.71,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "L",
-                    "L",
-                    "W",
-                    "W"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "away_stats": {
-                "total_matches": 15,
-                "btts_pct": 47,
-                "over15_pct": 87,
-                "over25_pct": 47,
-                "over35_pct": 27,
-                "avg_goals_scored": 2.0,
-                "avg_goals_conceded": 1.2,
-                "avg_corners": 0,
-                "avg_yellow": 0,
-                "avg_red": 0,
-                "avg_shots": 0,
-                "avg_shots_on_target": 0,
-                "avg_xg": 0,
-                "avg_fouls": 0,
-                "avg_offsides": 0,
-                "form": [
-                    "W",
-                    "W",
-                    "D",
-                    "D",
-                    "L"
-                ],
-                "corners_per_match": [],
-                "yellow_per_match": [],
-                "shots_per_match": [],
-                "xg_per_match": []
-            },
-            "h2h": [],
-            "odds": {
-                "home": 5,
-                "draw": 4,
-                "away": 1.67
-            }
-        },
-        {
             "home": "Levante",
             "away": "Valencia",
             "datetime": "15:15",
@@ -896,7 +821,7 @@
             "h2h": [],
             "odds": {
                 "home": 2.7,
-                "draw": 3.2,
+                "draw": 3.25,
                 "away": 2.63
             }
         },
@@ -1045,9 +970,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 9.5,
+                "home": 12,
                 "draw": 8,
-                "away": 1.22
+                "away": 1.18
             }
         },
         {
@@ -1499,6 +1424,156 @@
                 "draw": 3.9,
                 "away": 4.75
             }
+        },
+        {
+            "home": "Elche",
+            "away": "Getafe",
+            "datetime": "08.01. 20:00",
+            "status": "scheduled",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "OnAyNEOF",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/elche-4jl02tPF/getafe-dboeiWOt/?mid=OnAyNEOF",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 73,
+                "over25_pct": 40,
+                "over35_pct": 33,
+                "avg_goals_scored": 1.2,
+                "avg_goals_conceded": 1.4,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "L",
+                    "D",
+                    "L",
+                    "L",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 33,
+                "over15_pct": 67,
+                "over25_pct": 53,
+                "over35_pct": 33,
+                "avg_goals_scored": 1.0,
+                "avg_goals_conceded": 1.8,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "W",
+                    "L",
+                    "W",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 2.55,
+                "draw": 3,
+                "away": 2.9
+            }
+        },
+        {
+            "home": "Vallecano",
+            "away": "Atl. Madryt",
+            "datetime": "39",
+            "status": "live",
+            "live_score": null,
+            "live_minute": null,
+            "match_id": "UTpWgGfT",
+            "match_url": "https://www.flashscore.pl/mecz/pilka-nozna/atl-madryt-jaarqpLQ/vallecano-8bcjFy6O/?mid=UTpWgGfT",
+            "league_id": "laliga",
+            "league_name": "La Liga",
+            "league_flag": "🇪🇸",
+            "home_stats": {
+                "total_matches": 14,
+                "btts_pct": 50,
+                "over15_pct": 79,
+                "over25_pct": 57,
+                "over35_pct": 29,
+                "avg_goals_scored": 1.21,
+                "avg_goals_conceded": 1.71,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "L",
+                    "L",
+                    "W",
+                    "W"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "away_stats": {
+                "total_matches": 15,
+                "btts_pct": 47,
+                "over15_pct": 87,
+                "over25_pct": 47,
+                "over35_pct": 27,
+                "avg_goals_scored": 2.0,
+                "avg_goals_conceded": 1.2,
+                "avg_corners": 0,
+                "avg_yellow": 0,
+                "avg_red": 0,
+                "avg_shots": 0,
+                "avg_shots_on_target": 0,
+                "avg_xg": 0,
+                "avg_fouls": 0,
+                "avg_offsides": 0,
+                "form": [
+                    "W",
+                    "W",
+                    "D",
+                    "D",
+                    "L"
+                ],
+                "corners_per_match": [],
+                "yellow_per_match": [],
+                "shots_per_match": [],
+                "xg_per_match": []
+            },
+            "h2h": [],
+            "odds": {
+                "home": 5,
+                "draw": 4,
+                "away": 1.65
+            }
         }
     ],
     "standings": [
@@ -1644,7 +1719,7 @@
         },
         {
             "team": "Atl. Madryt",
-            "points": "38",
+            "points": "41",
             "rank": 3,
             "url": "https://www.flashscore.pl/druzyna/atl-madryt/jaarqpLQ/",
             "league_id": "laliga"
@@ -1781,5 +1856,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2027-01-02 05:55"
+    "updated": "2027-01-02 13:46"
 }
