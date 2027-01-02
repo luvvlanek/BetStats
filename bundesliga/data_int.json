@@ -753,7 +753,7 @@
         {
             "home": "Vallecano",
             "away": "Atl. Madryt",
-            "datetime": "02.01. 13:00",
+            "datetime": "13:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -822,13 +822,13 @@
             "odds": {
                 "home": 5,
                 "draw": 4,
-                "away": 1.65
+                "away": 1.67
             }
         },
         {
             "home": "Levante",
             "away": "Valencia",
-            "datetime": "02.01. 15:15",
+            "datetime": "15:15",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -895,15 +895,15 @@
             },
             "h2h": [],
             "odds": {
-                "home": 2.55,
-                "draw": 3.25,
-                "away": 2.75
+                "home": 2.7,
+                "draw": 3.2,
+                "away": 2.63
             }
         },
         {
             "home": "Real Sociedad",
             "away": "Osasuna",
-            "datetime": "02.01. 17:30",
+            "datetime": "17:30",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -970,15 +970,15 @@
             },
             "h2h": [],
             "odds": {
-                "home": 1.62,
-                "draw": 4.33,
-                "away": 5
+                "home": 1.65,
+                "draw": 4.2,
+                "away": 4.75
             }
         },
         {
             "home": "Espanyol",
             "away": "Barcelona",
-            "datetime": "02.01. 20:00",
+            "datetime": "20:00",
             "status": "scheduled",
             "live_score": null,
             "live_minute": null,
@@ -1045,9 +1045,9 @@
             },
             "h2h": [],
             "odds": {
-                "home": 11,
-                "draw": 9,
-                "away": 1.18
+                "home": 9.5,
+                "draw": 8,
+                "away": 1.22
             }
         },
         {
@@ -1781,5 +1781,5 @@
             "flag": "🇪🇸"
         }
     ],
-    "updated": "2027-01-01 23:53"
+    "updated": "2027-01-02 05:55"
 }
